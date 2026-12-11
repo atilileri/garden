@@ -9,3 +9,16 @@ plugins:
   # Second filter: only pages with publish: true are built.
   - source: "@quartz-community/explicit-publish"
     enabled: true
+  # Graph on every page shows the whole site with tags as nodes, so the home
+  # page reads as a tag cloud: videos cluster around the tags they share.
+  - source: "@quartz-community/graph"
+    enabled: true
+    options:
+      localGraph:
+        depth: -1
+        showTags: true
+        focusOnHover: true
+        scale: 0.9
+    layout:
+      position: right
+      priority: 10
