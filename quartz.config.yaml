@@ -19,14 +19,6 @@ plugins:
         showTags: true
         focusOnHover: true
         scale: 0.9
-        # Spread nodes out so their names can be read.
-        repelForce: 1.5
-        linkDistance: 70
-        fontSize: 0.5
-      globalGraph:
-        repelForce: 1.5
-        linkDistance: 70
-        fontSize: 0.5
     layout:
       position: right
       priority: 10
