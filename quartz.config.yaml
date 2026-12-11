@@ -22,3 +22,12 @@ plugins:
     layout:
       position: right
       priority: 10
+  # Footer on every page: a link back to the personal website.
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        atilileri.github.io: https://atilileri.github.io/
+    layout:
+      position: footer
+      priority: 50
