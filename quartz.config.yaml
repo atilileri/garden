@@ -19,9 +19,14 @@ plugins:
         showTags: true
         focusOnHover: true
         scale: 0.9
-        opacityScale: 0 # no names on zoom; only the hovered node shows its name
+        # Spread nodes out so their names can be read.
+        repelForce: 1.5
+        linkDistance: 70
+        fontSize: 0.5
       globalGraph:
-        opacityScale: 0
+        repelForce: 1.5
+        linkDistance: 70
+        fontSize: 0.5
     layout:
       position: right
       priority: 10
