@@ -1,0 +1,11 @@
+# The site is built by quartz-community/action from content/ only.
+# content/ is written by memex/scripts/export.py; don't edit it by hand.
+extends: default
+configuration:
+  pageTitle: Garden
+  baseUrl: atilileri.github.io/garden
+  enableSPA: true
+plugins:
+  # Second filter: only pages with publish: true are built.
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
