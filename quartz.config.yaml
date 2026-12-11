@@ -19,6 +19,9 @@ plugins:
         showTags: true
         focusOnHover: true
         scale: 0.9
+        opacityScale: 0 # no names on zoom; only the hovered node shows its name
+      globalGraph:
+        opacityScale: 0
     layout:
       position: right
       priority: 10
