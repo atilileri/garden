@@ -9,6 +9,18 @@ plugins:
   # Second filter: only pages with publish: true are built.
   - source: "@quartz-community/explicit-publish"
     enabled: true
+  # Left explorer: folders first, then pages newest first by frontmatter date,
+  # so the videos list reads as a timeline. Pages without a date go last.
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      sort:
+        - folder
+        - { by: date, direction: desc }
+        - title
+    layout:
+      position: left
+      priority: 50
   # Graph on every page shows the whole site with tags as nodes, so the home
   # page reads as a tag cloud: videos cluster around the tags they share.
   - source: "@quartz-community/graph"
