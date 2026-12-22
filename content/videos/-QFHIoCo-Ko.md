@@ -1,6 +1,6 @@
 ---
 title: "Full Walkthrough: Workflow for AI Coding — Matt Pocock"
-description: "Matt Pocock, a teacher of AI coding, builds one feature live to show his full workflow: agree on the idea with the AI, write down the goal, split it into small tasks, let AI agents code alone, then c…"
+description: "Matt Pocock, a teacher of AI coding, builds one feature live to show a full workflow: agree on the idea with the AI, write it down, split it into small tickets, let AI agents code them, then test by…"
 date: "2026-04-24"
 tags: ["ai-coding-workflow", "context-engineering"]
 video_id: "-QFHIoCo-Ko"
@@ -13,154 +13,144 @@ AI Engineer · 2026-04-24 · 1:36:30 · [Watch on YouTube](https://www.youtube.c
 
 ## Özet
 
-**Kısaca:** AI ile kodlama dersleri veren Matt Pocock, canlı olarak bir özellik geliştirip bütün iş akışını gösteriyor: AI ile fikirde anlaşmak, hedefi yazmak, işi küçük görevlere bölmek, kodu AI agent'lara yazdırmak ve sonucu elle kontrol etmek. Vardığı ana sonuç şu: AI agent'lardan iyi iş çıkmasını sağlayan şey, küçük görevler, testler ve düzgün kurgulanmış kod gibi yazılım mühendisliğinin eski alışkanlıkları. Planlama, kodun yapısı ve son kontrol insanda kalmalı, yalnızca kodlamanın kendisi devredilmeli.
+**Kısaca:** AI ile kodlama eğitmeni Matt Pocock, canlı olarak tek bir özellik geliştirip baştan sona bir iş akışı gösteriyor: AI ile fikir üzerinde anlaşmak, bunu yazıya dökmek, küçük işlere bölmek, kodu AI agent'lara yazdırmak ve sonucu elle test etmek. Vardığı ana sonuç şu: AI agent'lara iyi iş çıkartan şey, küçük görevler, erken geri bildirim, iyi testler ve düzgün kod yapısı gibi köklü yazılım mühendisliği alışkanlıkları. Planlama, kodun yapısı ve son test insanda kalmalı; yalnızca aradaki kodlama devredilmeli.
 
-1. **Her görevi küçük tutun, çünkü konuşma uzadıkça AI modeli daha kötü kararlar verir.** ([0:50](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=50s))
-   1. *Arka plan: Modeller metni token denen küçük parçalar hâlinde okur. HumanLayer şirketinden Dex Horthy, konuşmanın modelin keskin olduğu ilk bölümüne "smart zone", sonrasına "dumb zone" diyor.*
-   2. Her yeni token diğerlerinin hepsiyle ilişkilendirildiği için yük karesel artar; tıpkı futbol ligine takım eklendikçe maç sayısının katlanması gibi.
-   3. Kodlama için sınırı yaklaşık 100.000 token olarak görüyor; bir milyon token alan modellerde de bu değişmiyor, fazladan alan daha çok uzun metinlerde bilgi aramaya yarıyor.
-   4. Numaralı aşama planları işi küçük tutar ama aslında bir döngüdür: "Ralph Wiggum" yöntemi son hedefi yazar ve AI'dan tekrar tekrar ona yaklaştıran küçük bir değişiklik ister.
-2. **Her işe, eski konuşmanın sıkıştırılmış özetiyle devam etmek yerine temiz bir konuşmayla başlayın.** ([7:30](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=450s))
-   1. *Arka plan: Kodlama araçlarında yer açmanın iki yolu var: clear konuşmayı siler, compact ise onun yerine yazılı bir özet koyar.*
-   2. Clear modeli hep aynı, bilinen başlangıç noktasına döndürür, böylece süreci buna göre kurabilirsiniz; compact sonrası kalan geçmiş ise her seferinde farklıdır.
-   3. Her zaman yüklü olan talimatları, yani system prompt'u çok kısa tutun: buraya 250.000 token koyanları görmüş; bu, işe doğrudan dumb zone'da başlamak demek.
-   4. Her oturumda kesin token sayısını ekranda gösterin ki kalitenin düştüğü noktaya ne kadar yaklaştığınızı bilin.
-3. **Herhangi bir plan yazılmadan önce, ikiniz de fikri aynı şekilde anlayana kadar AI size soru sorsun.** ([11:04](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=664s))
-   1. *Arka plan: Demo, belirsiz bir müşteri mesajıyla başlıyor: öğrenciler kurs platformunu erken bırakıyor, oyunlaştırma eklensin. "grill-me" skill'i, AI'a onu sorguya çekmesini söyleyen kısa, kayıtlı bir talimat.*
-   2. AI soruları tek tek soruyor ve her birine bir cevap öneriyor; oturumlar 40, 80, hatta 100 soruya çıkabiliyor.
-   3. Kimsenin düşünmediği konuları ortaya çıkarıyor: örneğin öğrenciler, özellik gelmeden önce bitirdikleri dersler için de puan almalı mı?
-   4. Öteki yolu, yani üretilen koda hiç bakmadan yalnızca spec'i düzenlemeyi de denemiş; kodun kontrolü elden gittiği için işe yaramadığını söylüyor.
-4. **Ne yapılacağı konusunda anlaşmak otomatikleştirilemez; bu yüzden cevapları bilen insanları AI ile aynı odaya koyun.** ([21:51](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=1311s))
-   1. *Arka plan: İşleri ikiye ayırıyor: başında insan olması gereken "human in the loop" görevler ve agent'ın tek başına yapabildiği "AFK" (klavye başında değilken) görevler.*
-   2. İşle ilgili sorularda alan uzmanı, geliştirici ve AI bir arada olmalı; teknik sorularda uzmanın yerini başka bir geliştirici almalı.
-   3. Kodlama AFK bir göreve dönüşebilir ama planlama dönüşemez, çünkü AI'ın sorduğu tercihleri ancak insanlar karara bağlayabilir.
-   4. Hazır bir framework'e bağlanmak yerine planlama araçlarınız size ait olsun: bir şey ters gittiğinde ancak görüp kontrol edebildiğiniz kısmı düzeltebilirsiniz.
-5. **Üzerinde anlaşılan fikri, nereye gidildiğini ve işin ne zaman bitmiş sayılacağını söyleyen kısa bir belgeye dönüştürün.** ([28:36](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=1716s))
-   1. *Arka plan: Bu belgeye PRD (ürün gereksinimleri belgesi) deniyor. Onunkinde sorun, çözüm, user story'ler (her kullanıcının neler yapabilmesi gerektiği), teknik kararlar ve test kararları yer alıyor.*
-   2. Biten PRD'yi okumuyor: AI ile zaten anlaşmış durumdalar, okumak yalnızca modelin özetleme becerisini sınamak olurdu, onu da model iyi yapıyor.
-   3. PRD, kodun hangi parçalarının değişeceğini de yazıyor; böylece kodun yapısı daha planlama aşamasından itibaren göz önünde kalıyor.
-   4. Kodu derinlemesine bilmek hâlâ kazandırıyor, çünkü dağınık bir kod tabanında çalışan her agent'tan dağınık iş çıkar.
-6. **İşi öyle bölün ki her görev, çalıştığını görebileceğiniz ince ama eksiksiz bir parça ortaya çıkarsın.** ([39:38](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2378s))
-   1. *Arka plan: Yazılımın veritabanı, sunucu ve ekran gibi katmanları var. "Vertical slice" ya da "tracer bullet" hepsine birden dokunur; adı, nişancıya atışın nereye gittiğini gösteren ışıklı mermilerden geliyor.*
-   2. Kendi hâline bırakılan AI katman katman ilerler; bu yüzden son katmana geçilene kadar bütün hiçbir şekilde test edilemez.
-   3. Demoda AI ilk görev olarak yalnızca puan servisini yazmayı önerdi; Pocock bunu "too horizontal" (fazla yatay) bularak reddetti.
-   4. Düzeltilen ilk görev, biten derse puan verip bunu dashboard'da göstermek oldu; bu hemen geri bildirim sağlıyor.
-7. **Hangi görevin hangisini beklemesi gerektiğini yazın, böylece birkaç agent aynı anda çalışabilir.** ([47:02](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2822s))
-   1. *Arka plan: Kanban panosu kullanıyor: bir dizi görev kartı; burada her kartta, önce hangi kartların bitmesi gerektiği de yazıyor.*
-   2. Numaralı bir planı yalnızca tek bir agent izleyebilir; kartlar ise hangi işlerin boşta olduğunu gösterir: ilki bitince diğer ikisi paralel yürüyebilir.
-   3. Bu bölmeyi kendisi gözden geçiriyor, çünkü kısa sürüyor ve görevlerin sırasındaki ya da biçimindeki hatalar kolayca görülüyor.
-   4. Kayıtlı talimatlar değiştirilmek için var: AI çok fazla soru soruyorsa ona biraz geri durmasını söyleyin ya da durma noktaları ekleyin.
-8. **Görevler hazır olunca, basit bir script sayesinde agent siz olmadan hepsini sırayla yapabilir.** ([52:15](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3135s))
-   1. *Arka plan: Bunu vardiyaya benzetiyor: insanlar gündüz planlıyor, AI gece kod yazıyor.*
-   2. Script, Anthropic'in kodlama aracı Claude Code'a açık görevleri, son beş commit'i ve bir prompt veriyor; başında durulmayan sürüm bunu yalıtılmış bir Docker container'ında tekrarlıyor.
-   3. Sırayı prompt belirliyor: kritik hatalar, geliştirme altyapısı, yeni dilimler, sonra rötuş ve refactoring. Tek başına yapılabilecek görev kalmayınca agent duruyor.
-   4. Döngüye almadan önce bir kez başında durarak çalıştırın; agent'ın nasıl davrandığını görüp prompt'u düzeltebilirsiniz.
-9. **Kodu AI yazınca insanın emeği, öncesinde ne yapılacağına karar vermeye ve sonrasında incelemeye kayar.** ([59:02](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3542s))
-   1. Eskisinden fazla code review bekleyin: başında durulmayan tek bir çalıştırma dört görevi bitirebiliyor; değişiklikleri küçük tutmanın iyi bir yolunu o da henüz bulamamış.
-   2. Ekip önce fikri, araştırmayı ve prototipleri tartışmalı; ekran tasarımında AI'dan üç tane atılacak deneme isteyin, çünkü AI görsel tasarımı hâlâ iyi değerlendiremiyor.
-   3. Kodu sizden önce AI incelesin ama temizlenmiş bir konuşmada; yoksa inceleyen dumb zone'da çalışır ve kodu yazandan daha zayıf kalır.
-10. **AI ancak işinin doğru olup olmadığını söyleyen otomatik kontroller kadar iyi kod yazabilir.** ([1:06:40](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4000s))
-    1. *Arka plan: Test-driven development (TDD), önce başarısız olan tek bir test yazmak, sonra onu geçirecek kadar kod yazmak, ardından kodu toparlamak demek.*
-    2. Testler ve tip kontrolleri (verinin doğru biçimde olup olmadığına bakan otomatik kontroller) yoksa AI kör kodlar; sonuç kötüyse önce bu kontrolleri iyileştirin.
-    3. Önce bütün kodu, sonra testleri yazan AI testlerde hile yapmaya meyilli; testi önce yazdırmak bunu çok zorlaştırıyor.
-    4. Demoda tip kontrolü bir hata yakaladı, agent bunu kendi başına düzeltti ve proje 284 testle tamamlandı.
-11. **Biten özelliği elle deneyin, çünkü kendi zevkiniz ürüne bu aşamada yansır.** ([1:11:28](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4288s))
-    1. Bütün testler geçmişti ama demoda daha ilk tıklamada hata çıktı, çünkü yeni veritabanı tablosu onun bilgisayarında oluşturulmamıştı.
-    2. Fikirden son kontrole kadar her adımı otomatikleştiren ekiplerin elinde zevksiz ya da istendiği gibi çalışmayan uygulamalar kalıyor.
-    3. Önce testlerin mantıklı şeyleri sınayıp sınamadığına, sonra koda bakın, ardından özelliği gerçek bir kullanıcı gibi deneyin.
-12. **Kodu, giriş noktaları basit olan az sayıda büyük parçaya ayırın; böylece AI onu test edebilir, siz de anlamaya devam edersiniz.** ([1:13:42](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4422s))
-    1. *Arka plan: John Ousterhout'un A Philosophy of Software Design kitabı bunlara "deep module" diyor: küçük bir arayüzün (diğer kodun kullandığı kısım) arkasında çok işlev. "Shallow module" ise birbirine bağlı bir sürü minik dosya.*
-    2. Çok sayıda minik dosyayı AI'ın takip etmesi ve test etmesi zor: her fonksiyonu tek başına sınıyor, birlikte çalışırken çıkan hataları kaçırıyor.
-    3. Arayüzü siz tasarlayın, içini AI'a bırakın; o zaman her parçanın yalnızca nasıl davrandığını bilmeniz yeter ve kodun bütünü aklınızda kalır.
-    4. improve code base architecture skill'i birleştirilebilecek ilişkili dosyaları buluyor; tarayıcıdaki video editörünü test edilebilir tek bir modüle toplamak, AI'ın değişikliklerinde gece ile gündüz kadar fark yaratmış.
-13. **Planlama belgelerini uzun uzun cilalamayın ve saklamayın, çünkü iş bitince değerleri de biter.** ([1:23:11](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4991s))
-    1. *Arka plan: "Doc rot", bir belgenin anlattığı kodla artık uyuşmaması demek.*
-    2. Bir ay sonra adlar, dosyalar, hatta gereksinimler değişmiş olabilir; eski PRD'yi bulan agent ona güvenir ve yanlış yönlenir.
-    3. PRD'leri GitHub issue'su olarak tutuyor ve iş bitince kapatıyor: agent isterse yine bakabiliyor ama bittiğini görüyor.
-    4. PRD'yi mükemmelleştirmek pek bir şey kazandırmıyor, çünkü o yalnızca yönü gösteren bir ipucu; baştaki sorgulama ve sondaki elle kontrol daha önemli.
-14. **Kodu yazan agent kodlama kurallarınıza gerektiğinde baksın, ama kodu inceleyen agent'a bu kuralları her zaman verin.** ([1:27:41](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5261s))
-    1. *Arka plan: "Push", talimatların modele her zaman gönderilmesi demek; CLAUDE.md dosyası böyle. "Pull" ise agent'ın isterse gidip alması; skill'ler böyle.*
-    2. İnceleyenin önünde hem yeni kod hem kurallar olmalı, çünkü bütün işi bu ikisini karşılaştırmak.
-    3. Sandcastle adlı kütüphanesi bunu paralel yürütüyor: planner beklemesi gerekmeyen görevleri seçiyor, her görev kodun yalıtılmış bir kopyasında yapılıyor, merger agent sonuçları birleştiriyor.
-    4. Yazmak için Claude modellerinden Sonnet'i, incelemek için daha güçlü olan Opus'u kullanıyor, çünkü incelemenin daha çok zekâ istediğini düşünüyor.
-15. **Bu iş akışını kendinize uyarlayabileceğiniz bir döngü olarak görün ve ilkelerini AI öncesinde yazılmış programlama kitaplarından öğrenin.** ([1:33:59](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5639s))
-    1. Elle kontrol, panoya yeni görevler çıkarır; agent'lar önceki işlerle uğraşırken siz bunları eklemeye devam edebilirsiniz.
-    2. Sonuç, ancak bir iki geliştiricinin içine sindikten sonra kapsamlı inceleme için bütün ekibe gider.
-    3. Eski kitaplar iyi yazılım pratiklerini zaten açık bir İngilizceyle anlatmış; prompt yazarken ihtiyacınız olan da tam olarak bu.
+1. **Konuşma uzadıkça AI modeli daha kötü kararlar veriyor; bu yüzden işleri küçük tutma öğüdü AI ile daha da önemli.** ([0:50](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=50s))
+   1. *Arka plan: Modeller metni token denen küçük kelime parçaları hâlinde okur; context window, modelin aynı anda tutabildiği metnin tamamıdır. Pocock bunun baş kısmına "smart zone", geri kalanına "dumb zone" diyor; terimler HumanLayer şirketinden Dex Horthy'ye ait.*
+   2. Pencere ne kadar büyük olursa olsun kalite 100.000 token civarında düşüyor; çünkü her yeni token diğerlerinin hepsiyle ilişkilendiriliyor ve yük karesel artıyor.
+   3. Büyük bir iş aşamalara bölünebilir; her aşama aynı planla yeni bir konuşmada başlayınca hepsi smart zone içinde kalır.
+   4. Bu aşamalar döngüye alınabilir; Ralph Wiggum denen yöntem yalnızca hedefi verip "küçük bir değişiklik yap" komutunu tekrarlar, ama Pocock daha fazla yapıyı tercih ediyor.
+2. **Yeni bir konuşma açmak, uzun bir konuşmayı araca özetletip sıkıştırmaktan daha iyi.** ([7:29](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=449s))
+   1. *Arka plan: Model, konuşmalar arasında hiçbir şey hatırlamaz. Kodlama araçları yer açmak için iki yol sunar: clear, sabit başlangıç talimatları dışında her şeyi siler; compact ise konuşmanın yerine kısa bir yazılı geçmiş koyar.*
+   2. Clear her seferinde aynı, bilinen duruma döndürür ve çalışma düzenini buna göre kurabilirsin; Pocock compact'i bu özelliği olmadığı için sevmiyor.
+   3. Sabit başlangıç talimatlarını çok kısa tut; buraya 250.000 token koyup daha iş başlamadan dumb zone'a girenler var.
+   4. Her kodlama oturumunda token sayısını ekranda göster ki kalitenin düştüğü noktaya ne kadar yakın olduğunu bilesin.
+3. **Plan yazılmadan önce AI sana sorular sorsun; ta ki ikiniz de fikri aynı şekilde anlayana kadar.** ([11:11](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=671s))
+   1. *Arka plan: Örnek uygulama bir çevrimiçi kurs platformu; istek ise öğrenciler yarıda bıraktığı için puan, seviye ve günlük seri isteyen kurgusal bir müşteri mesajı. Pocock işe "grill-me" ile başlıyor; bu bir skill, yani AI'ın yükleyebildiği kısa ve tekrar kullanılabilir bir talimat dosyası.*
+   2. Skill soruları tek tek sorup her birine bir cevap öneriyor, çünkü AI araçları yoksa hemen plana atlıyor; oturumlar 40 ila 100 soruyu bulabiliyor.
+   3. Daha önce bitirilen derslerin puan kazandırıp kazandırmayacağını sordu; bunu ne müşteri ne Pocock düşünmüştü. Kimse sıfırdan başlamasın diye evet cevabını önerdi.
+   4. Bu adım yalnızca AI'a bırakılamaz: cevabı bilen kişiyi, yani alan uzmanını ya da başka bir geliştiriciyi aynı oturuma kat.
+4. **Üzerinde anlaşılan fikri, işin bitmiş hâlini anlatan bir belgeye dönüştür; ama onu satır satır okumakla vakit harcama.** ([28:36](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=1716s))
+   1. *Arka plan: Bu belgeye PRD, yani ürün gereksinimleri belgesi deniyor. PRD varılacak yeri, ayrı bir görev listesi ise oraya giden yolu anlatıyor.*
+   2. İçinde sorun, çözüm, kullanıcı hikâyeleri (örnekte 18 tane), kod ve test kararları ile vazgeçilenleri kaydeden bir kapsam dışı listesi var.
+   3. Pocock belgeyi okumuyor; ortak anlayış görüşmede zaten kuruldu ve modeller iyi özetliyor, yani okumak yalnızca özeti denetlemek olurdu.
+   4. Kod burada bile hesapta: AI programın hangi parçalarını ekleyip değiştireceğini listeliyor, Pocock da belge yazılmadan önce bunları onaylıyor.
+5. **Ne daha akıllı araçlar ne de metin için daha geniş yer, kodunu anlama ihtiyacını ortadan kaldırıyor.** ([36:00](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2160s))
+   1. Kötü kod tabanı kötü agent demek: dağınık kodda çalışan AI dağınık iş çıkarır, bu yüzden kodu derinlemesine anlayan geliştirici AI'dan daha çok verim alır.
+   2. Bir milyon token'lık pencereler çoğunlukla dumb zone'u büyütüyor; dev metinlerde bilgi bulmaya yarıyor, ama kodlamada verimli aralık hâlâ 100.000 token civarında.
+6. **İşi, her biri sistemin tamamından geçen ince parçalara böl; böylece her parça biter bitmez denenebilir.** ([39:39](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2379s))
+   1. *Arka plan: Bir uygulamanın veritabanı, sunucu kodu ve ekranlar gibi katmanları vardır. Vertical slice bunların hepsine birden dokunur; nereye nişan aldığını gösteren ışıklı mermiden esinle tracer bullet da denir.*
+   2. AI kendi hâline bırakılınca katman katman ilerliyor; bu yüzden katmanların birlikte çalışıp çalışmadığı son aşamaya kadar test edilemiyor.
+   3. Örnekte önerilen ilk görev yalnızca veritabanını ve servisi kuruyordu; Pocock "The first slice is too horizontal" (ilk dilim fazla yatay) diye karşılık verdi.
+   4. Yeni ilk görev, ders bitirince kazanılan ve öğrencinin panelinde görünen puan oldu; bölünmeyi gözden geçirmek kısa sürüyor ve bu tür hataları yakalıyor.
+7. **Planlama talimatlarının kontrolü sende olsun ki işine yaramadıklarında değiştirebilesin.** ([47:12](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2832s))
+   1. Ortada net bir kazanan yokken hazır planlama framework'leri riskli; bir şey ters gittiğinde içini göremediğin için düzeltemiyorsun.
+   2. AI'ın soruları çok uzuyorsa skill'i değiştir: daha az sorsun ya da durma noktaları olsun.
+   3. Pocock eskiden planlar rahat okunsun diye AI'a kısalık uğruna dil bilgisinden ödün vermesini söylüyordu; plan okumanın yerini görüşme alınca bundan vazgeçti.
+8. **Görevleri, önce neyin bitmesi gerektiğini belirten ayrı kayıtlar olarak yaz; böylece AI agent'lar sen olmadan sırayla halledebilir.** ([49:31](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2971s))
+   1. *Arka plan: Pocock bu kayıtları Kanban board olarak tutuyor; yani hangi işin hangisini beklettiğini gösteren bir görev listesi. İnsanlar "gündüz vardiyasında" plan yapıyor, agent'lar "gece vardiyasında" kod yazıyor.*
+   2. Numaralı bir plan tek agent'a uygun; bağımlılıkları belli görevlerde ise birkaç agent, önü açık işleri aynı anda alabiliyor.
+   3. Küçük bir script agent'a tüm görevleri, son beş commit'i ve talimatları veriyor; agent bir işi yapıp commit ediyor ve iş kalmayana kadar tekrarlıyor.
+   4. Önce başında durarak bir kez çalıştır ve talimatları düzelt; gözetimsiz sürüm sonra bilgisayarda yalıtılmış bir ortam olan Docker içinde çalışıyor.
+9. **Kodlamayı AI'a devretmek insana incelenecek daha çok kod bırakıyor; ne yapılacağına karar vermek ise hâlâ ekip işi.** ([58:12](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3492s))
+   1. Bir döngü tek seferde dört görevi bitirebiliyor, bu da kod incelemelerini küçük tutma kuralıyla çelişiyor; Pocock'un çözümü yok, daha çok inceleme bekliyor.
+   2. Ekipte fikri, araştırmayı, prototipi ve gereksinim belgesini paylaşıp tartışın; hedef netleşene kadar gidip gelin, kodlamaya ancak ondan sonra başlayın.
+   3. AI ekranların nasıl göründüğünü değerlendirmede hâlâ zayıf; üç geçici sürüm iste, birini seç ve bu seçimi planlama görüşmesine geri taşı.
+10. **AI'ın yazdığı kodun ne kadar iyi olabileceğini, otomatik kontrollerinin kalitesi belirliyor.** ([1:04:23](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3863s))
+    1. *Arka plan: Test gibi kontroller olmadan AI, kodunun çalışıp çalışmadığını bilemez. Test-driven development (TDD) yönteminde önce başarısız olan bir test, sonra onu geçirecek kadar kod yazılır.*
+    2. Testi önce yazmak hile yapmayı zorlaştırıyor; AI önce tüm kodu, sonra tüm testleri yazınca testler genelde kötü oluyor.
+    3. Örnekte kontroller bir tip hatası, yani veri türü uyuşmazlığı yakaladı; agent bunu düzeltti ve ardından 284 testin hepsi geçti.
+    4. AI'a kodunu yeni bir konuşmada incelet; uzun bir konuşmanın sonunda yapılan inceleme dumb zone'a denk gelir.
+11. **Biten özelliği yine de bir insan elle denemeli; insanın muhakemesi ve zevki ürüne bu noktada giriyor.** ([1:11:03](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4263s))
+    1. Bütün testler geçtiği hâlde örnek uygulama tamamlanan ilk derste hata verdi, çünkü yeni veritabanı tablosu o makinede henüz oluşturulmamıştı.
+    2. Fikirden son teste kadar her şeyi otomatikleştiren ekiplerin elinde zevkten yoksun ya da istendiği gibi çalışmayan uygulamalar kalıyor.
+12. **Kodu, dışarıdan kullanımı basit, az sayıda büyük parçadan kur; AI o zaman yolunu bulabiliyor ve parçaları düzgün test edebiliyor.** ([1:13:41](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4421s))
+    1. *Arka plan: John Ousterhout'un A Philosophy of Software Design kitabı bunlara deep module diyor: küçük bir arayüzün, yani diğer kodun kullandığı kısmın arkasında çok işlev. Shallow module'lar ise birbirine bağımlı bir sürü minik dosya.*
+    2. Çok sayıda minik parça olunca AI her bağlantıyı izlemek zorunda kalıyor; parçaları tek tek test edip birlikte çalışırken çıkan hataları kaçırıyor.
+    3. Arayüzleri kendin tasarla, içini AI'a yazdır; böylece her satırı incelemeden kodunun haritasını aklında tutarsın.
+    4. "Improve codebase architecture" adlı skill birleştirmeye değer parçaları buluyor; örnekte ilk sıradaki bulgu, hiç testi olmayan quiz puanlamaydı.
+13. **Biten planları ortadan kaldır, yenilerini de sonsuza dek cilalama; çünkü güncelliğini yitirmiş belgeler AI agent'ları yanıltıyor.** ([1:23:09](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4989s))
+    1. Bir ay sonra isimler, dosyalar, hatta gereksinimler değişmiş olabilir; ama eski planı bulan agent ona güvenir. Pocock buna doc rot (belge çürümesi) diyor.
+    2. Pocock planları GitHub issue, yani çevrimiçi iş kaydı olarak tutup bitince kapatıyor; agent isterse okuyabiliyor ama işin bittiğini de görüyor.
+    3. Gereksinim belgesini mükemmelleştirmenin getirisi az; emek asıl baştaki görüşmede ve sonucu test ederken karşılığını veriyor.
+14. **Kodu yazan AI kodlama kurallarına gerektiğinde baksın; ama kodu inceleyen AI'a bu kuralları her zaman ver.** ([1:27:41](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5261s))
+    1. *Arka plan: Push, talimatın agent'a her zaman gönderilmesidir; örneğin CLAUDE.md dosyasıyla. Pull ise agent'ın talimatı istediğinde açabilmesidir; skill'lerde olduğu gibi.*
+    2. İnceleyen agent'ın karşılaştırma yapabilmesi için hem yeni kod hem de kurallar önünde olmalı.
+    3. Pocock'un ücretsiz aracı Sandcastle bunu paralel yürütüyor: planlayıcı önü açık görevleri seçiyor, her birine yalıtılmış bir yazar ve inceleyici düşüyor, sonuçları bir birleştirici topluyor.
+    4. Pocock kodu daha ucuz model Sonnet'e yazdırıp daha güçlü Opus'a incelettiriyor, çünkü inceleme daha fazla zekâ istiyor.
+15. **İş akışını kendine göre uyarladığın bir döngü olarak gör; ilkelerini de AI öncesinde yazılmış yazılım kitaplarından öğren.** ([1:32:47](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5567s))
+    1. Elle test yeni görevler doğuruyor; agent'lar öncekiler üzerinde çalışırken bile bunlar listeye eklenebiliyor.
+    2. Bu döngüyü bir iki geliştirici yürütebilir; sonuçtan memnun kaldıklarında işi tam bir inceleme için ekiple paylaşırlar.
+    3. Onlarca yıllık kitaplar iyi uygulamaları zaten sade bir dille anlatmış; bu fikirler doğrudan AI talimatlarına konabiliyor.
 
 ## Summary
 
-**In short:** Matt Pocock, a teacher of AI coding, builds one feature live to show his full workflow: agree on the idea with the AI, write down the goal, split it into small tasks, let AI agents code alone, then check the result by hand. His main conclusion is that long-established software engineering habits, such as small tasks, tests and well-shaped code, are what make AI agents produce good work. People should stay in charge of planning, code structure and final checking, and hand over only the coding itself.
+**In short:** Matt Pocock, a teacher of AI coding, builds one feature live to show a full workflow: agree on the idea with the AI, write it down, split it into small tickets, let AI agents code them, then test by hand. The main conclusion is that long-standing software engineering habits, such as small tasks, early feedback, good tests and clean code structure, are what make AI agents produce good work. People should stay in charge of planning, code structure and final testing, and hand over only the coding in between.
 
-1. **Keep each task small, because an AI model makes worse decisions as its conversation gets longer.** ([0:50](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=50s))
-   1. *Background: Models read text in small pieces called tokens. Dex Horthy of the company HumanLayer calls the early, sharp part of a conversation the "smart zone" and the later part the "dumb zone".*
-   2. Every new token has to be related to all the others, so the strain grows quadratically, like the number of matches when a football league adds teams.
-   3. He puts the limit for coding at about 100,000 tokens, even for models that accept one million; the extra room mainly helps with finding facts in long texts.
-   4. Numbered phase plans keep work small, but they are really a loop: the "Ralph Wiggum" method states the end goal and repeatedly asks for one small change towards it.
-2. **Start each piece of work in a fresh conversation instead of continuing from a compressed summary of the old one.** ([7:30](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=450s))
-   1. *Background: Coding tools offer two ways to free up space: clearing deletes the conversation, while compacting replaces it with a written summary.*
-   2. Clearing always returns the model to the same known starting state, so you can design your process around it; a compacted history is different every time.
-   3. Keep the system prompt, the instructions that are always loaded, tiny: he has seen people put 250,000 tokens there, which starts them in the dumb zone.
-   4. Show the exact token count on screen in every session, so you know how close you are to the point where quality drops.
-3. **Before any plan is written, have the AI question you until you both understand the idea the same way.** ([11:04](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=664s))
-   1. *Background: The demo starts from a vague client message: students leave a course platform early, so add game-like rewards. His "grill-me" skill is a short saved instruction telling the AI to interview him.*
-   2. The AI asks one question at a time and recommends an answer to each; sessions can run to 40, 80 or even 100 questions.
-   3. It raises issues nobody had considered, such as whether students should get points for lessons they finished before the feature existed.
-   4. He tried the alternative, editing only a written spec and never looking at the code it generates, and says it fails because you lose your grip on the code.
-4. **Agreeing on what to build can't be automated, so put the people who know the answers in the room with the AI.** ([21:51](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=1311s))
-   1. *Background: He sorts work into "human in the loop" tasks, which need a person present, and "AFK" (away from keyboard) tasks, which an agent can do alone.*
-   2. Business questions need the domain expert, the developer and the AI together; technical questions need a fellow developer instead.
-   3. Coding can become an AFK task, but planning can't, because only people can settle the choices the AI asks about.
-   4. Own your planning tools instead of adopting a ready-made framework: when something goes wrong, you can only fix the parts you can see and control.
-5. **Turn the agreed idea into a short document that says where you are going and what counts as finished.** ([28:36](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=1716s))
-   1. *Background: This is a PRD, a product requirements document. His version lists the problem, the solution, user stories (what each user should be able to do), technical decisions and testing decisions.*
-   2. He doesn't read the finished PRD: he and the AI already agree, so reading it would only test how well the model summarises, which it does well.
-   3. The PRD also names the parts of the code that will change, so the code's structure stays in view from the planning stage.
-   4. Knowing code deeply still pays off, because a messy code base gets messy work out of any agent put into it.
-6. **Split the work so that every task delivers a thin but complete piece you can see working.** ([39:38](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2378s))
-   1. *Background: Software has layers, such as database, server and screen. A "vertical slice" or "tracer bullet" touches all of them at once; the name comes from glowing bullets that show a gunner where the shots go.*
-   2. Left alone, AI builds layer by layer, so nothing can be tested as a whole until the last layer is started.
-   3. In the demo the AI first proposed building only the points service; he rejected it as "too horizontal".
-   4. The corrected first task was awarding points for a finished lesson and showing them on the dashboard, which gives feedback straight away.
-7. **Record which task must wait for which, and several agents can work at the same time.** ([47:02](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2822s))
-   1. *Background: He uses a Kanban board: a set of task tickets, here with a note on each saying which others must be finished first.*
-   2. A numbered plan can be followed by only one agent, while tickets show which tasks are free: after the first is done, two others can run in parallel.
-   3. He reviews this split himself, because it is quick to do and mistakes in the order or shape of tasks are easy to spot.
-   4. The saved instructions are meant to be adjusted: if the AI asks too many questions, tell it to hold back or add stopping points.
-8. **Once the tasks are ready, a simple script can let an agent work through them without you.** ([52:15](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3135s))
-   1. *Background: He compares it to shifts: people plan during the day, and the AI codes at night.*
-   2. The script gives Claude Code, Anthropic's coding tool, all open tasks, the last five code changes and one prompt; the unattended version repeats this inside an isolated Docker container.
-   3. The prompt sets the order: critical bug fixes, development infrastructure, new slices, then polish and refactoring. The agent stops when no unattended tasks remain.
-   4. Run it once while watching before you loop it, so you can see how the agent behaves and correct the prompt.
-9. **When AI writes the code, human effort moves to deciding what to build before it and reviewing after it.** ([59:02](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3542s))
-   1. Expect more code review than before: one unattended run may finish four tasks, and he has no good answer yet for keeping the changes small.
-   2. Teams should argue over the idea, research and prototypes first; for screens, ask for three throwaway versions, because AI still judges visual design poorly.
-   3. Let an AI review the code before you do, but in a cleared conversation; otherwise the reviewer works in the dumb zone and is less sharp than the author.
-10. **An AI can only code as well as the automatic checks that tell it whether its work is right.** ([1:06:40](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4000s))
-    1. *Background: Test-driven development (TDD) means writing one test that fails, then writing just enough code to make it pass, then tidying up.*
-    2. Without tests and type checks (automatic checks that data has the right form) the AI is coding blind; if its output is poor, improve these checks first.
-    3. AI that writes all the code first and the tests afterwards tends to cheat on the tests; writing the test first makes that much harder.
-    4. In the demo the type check caught an error, the agent fixed it by itself, and the project ended with 284 tests.
-11. **Try the finished feature by hand, because that is where your own taste gets into the product.** ([1:11:28](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4288s))
-    1. All tests had passed, yet his first click in the demo gave an error because a new database table had not been created on his machine.
-    2. Teams that automate every step, from idea to final check, end up with apps that lack taste or don't work as intended.
-    3. Review the tests first to see whether they check sensible things, then the code, then use the feature like a real user.
-12. **Organise code into a few large parts with simple entry points, so AI can test it and you can still understand it.** ([1:13:42](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4422s))
-    1. *Background: John Ousterhout's book A Philosophy of Software Design calls these "deep modules": much functionality behind a small interface, the part other code uses. "Shallow modules" are many tiny connected files.*
-    2. Many tiny files are hard for AI to trace and test: it checks each function alone and misses mistakes in how they work together.
-    3. Design the interface yourself and leave the inside to AI; you then need to know only how each part behaves, which keeps the whole code base in your head.
-    4. His improve code base architecture skill finds related files to merge; wrapping his browser video editor in one testable module made AI's changes "night and day" better.
-13. **Don't polish planning documents for long or keep them around, because their value ends when the work is done.** ([1:23:11](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4991s))
-    1. *Background: "Doc rot" means a document no longer matches the code it describes.*
-    2. A month later names, files and even requirements may have changed, and an agent that finds the old PRD will trust it and be misled.
-    3. He keeps PRDs as GitHub issues and closes them when finished: an agent can still look them up, but sees that they are done.
-    4. Perfecting a PRD brings little, because it is only a hint of the direction; the early questioning and the final hand check matter more.
-14. **Let the agent that writes code look up your coding rules when needed, but always hand them to the agent that reviews it.** ([1:27:41](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5261s))
-    1. *Background: "Push" means instructions are always sent to the model, as with the CLAUDE.md file. "Pull" means the agent can fetch them if it wants, as with skills.*
-    2. The reviewer needs both the new code and the rules in front of it, because its whole job is to compare the two.
-    3. His free library Sandcastle runs this in parallel: a planner picks unblocked tasks, each gets its own isolated copy of the code, and a merger agent combines the results.
-    4. He uses the Claude model Sonnet for writing and the stronger Opus for reviewing, because he thinks reviewing needs more intelligence.
-15. **Treat the workflow as a cycle you can adapt, and learn its principles from programming books written before AI.** ([1:33:59](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5639s))
-    1. Checking by hand produces new tasks for the board, so you can add them while agents are still working on earlier ones.
-    2. Only when one or two developers are happy with the result does it go to the whole team for a full review.
-    3. Old books already put good software practice into clear English, which is exactly what you need when writing prompts.
+1. **An AI model makes worse decisions as a conversation gets longer, so the old advice to keep tasks small matters even more with AI.** ([0:50](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=50s))
+   1. *Background: Models read text as tokens, which are small pieces of words, and the context window is all the text a model can hold at once. Pocock calls its early part the "smart zone" and the rest the "dumb zone", terms borrowed from Dex Horthy of the company HumanLayer.*
+   2. Quality drops at around 100,000 tokens whatever the window size, because every new token must be related to all the others, so the load grows quadratically.
+   3. A big job can be cut into phases, each started in a fresh conversation with the same plan, so every phase stays in the smart zone.
+   4. Those phases can run in a loop; one version, called Ralph Wiggum, gives only the end goal and repeats "make a small change", but Pocock prefers more structure.
+2. **Starting a fresh conversation is better than letting the tool shrink a long one into a summary.** ([7:29](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=449s))
+   1. *Background: A model remembers nothing between conversations. Coding tools offer two ways to free space: clearing deletes everything except the fixed starting instructions, while compacting replaces the conversation with a short written history.*
+   2. Clearing always returns to exactly the same known state, so you can design your way of working around it; Pocock dislikes compacting for lacking this.
+   3. Keep the fixed starting instructions tiny, because some people load 250,000 tokens there and begin in the dumb zone before doing any work.
+   4. Show the exact token count on screen in every coding session, so you know how close you are to the point where quality drops.
+3. **Before any plan is written, have the AI question you until you both understand the idea the same way.** ([11:11](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=671s))
+   1. *Background: The demo app is an online course platform, and the brief is a made-up client message asking for points, levels and streaks because students drop out. Pocock starts with "grill-me", a skill, meaning a short reusable instruction file the AI can load.*
+   2. The skill asks one question at a time and recommends an answer to each, because AI tools otherwise rush to a plan; sessions can reach 40 to 100 questions.
+   3. It asked whether lessons already finished should earn points, something neither the client nor Pocock had considered, and suggested yes so nobody starts at zero.
+   4. This step can't be left to AI alone: bring the person who knows the answers, a domain expert or another developer, into the same session.
+4. **Turn the agreed idea into a document that says what finished looks like, but don't spend time reading it closely.** ([28:36](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=1716s))
+   1. *Background: This is a PRD, a product requirements document. It describes the destination, while a separate set of tasks describes the journey there.*
+   2. It holds the problem, the solution, user stories (18 in the demo), code and testing decisions, and an out-of-scope list that records what was decided against.
+   3. Pocock doesn't read it, because the interview already created the shared understanding and models are good at summarizing, so reading would only check the summary.
+   4. The code is considered even here: the AI lists which parts of the program it will add or change, and Pocock confirms them before the document is written.
+5. **Neither smarter tools nor more room for text removes the need to understand your code.** ([36:00](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2160s))
+   1. Bad codebases make bad agents: an AI working in messy code produces messy results, so developers who understand code deeply get more out of it.
+   2. One-million-token windows mostly add more dumb zone; they help with finding facts in huge texts, but the useful range for coding stays around 100,000 tokens.
+6. **Split the work into thin pieces that each run through the whole system, so every piece can be tried as soon as it is done.** ([39:39](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2379s))
+   1. *Background: An app has layers, such as the database, the server code and the screens. A vertical slice, also called a tracer bullet after glowing ammunition that shows where you are aiming, touches all of them at once.*
+   2. Left alone, AI builds layer by layer, so nobody can test whether the layers work together until the last phase.
+   3. In the demo the first proposed task built only the database and the service, so Pocock replied "The first slice is too horizontal".
+   4. The new first task was points for finishing a lesson, visible on the student's dashboard; reviewing the split is quick and catches such mistakes.
+7. **Keep control of your own planning instructions, so you can change them when they stop working for you.** ([47:12](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2832s))
+   1. Ready-made planning frameworks are risky while no clear winner exists, because when something fails you can't see inside them to fix it.
+   2. If the AI's interview goes on too long, edit the skill to ask less or to add stopping points.
+   3. Pocock used to tell the AI to "sacrifice grammar for the sake of concision" to get readable plans, but dropped it once the interview replaced reading plans.
+8. **Write tasks as separate tickets that say what must be finished first, so AI agents can work through them without you.** ([49:31](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=2971s))
+   1. *Background: Pocock keeps the tickets as a Kanban board, a list of tasks with links showing which one blocks which. People plan during the "day shift", and agents code during the "night shift".*
+   2. A numbered plan suits only one agent, while tickets with dependencies let several agents take any unblocked tasks at the same time.
+   3. A small script gives the agent all tickets, the last five code commits and instructions; it does one task, commits, and repeats until none are left.
+   4. Run it once while watching and fix the instructions first; the unattended version then runs inside Docker, an isolated environment on the computer.
+9. **Handing coding to AI leaves people with more code to review, and deciding what to build is still team work.** ([58:12](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3492s))
+   1. One loop can finish four tickets at once, which clashes with the rule of keeping code reviews small; Pocock has no solution and expects more reviewing.
+   2. In a team, share and argue over the idea, research, prototype and requirements document, going back and forth until the goal is clear, and only then start coding.
+   3. AI is still weak at judging how screens look, so ask for three throwaway versions, pick one, and feed that choice back into the planning interview.
+10. **The quality of your automatic checks sets the limit on how good the AI's code can be.** ([1:04:23](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=3863s))
+    1. *Background: Without checks such as tests, the AI can't tell whether its code works. In test-driven development (TDD), you write a test that fails first, then just enough code to make it pass.*
+    2. Writing the test first makes cheating harder; when AI writes all the code and then all the tests, the tests tend to be poor.
+    3. In the demo the checks caught a type error, a mismatch in the kind of data used, which the agent fixed before all 284 tests passed.
+    4. Have the AI review its code in a fresh conversation, because a review at the end of a long one happens in the dumb zone.
+11. **A person must still try the finished feature by hand, because that is where human judgment and taste enter the product.** ([1:11:03](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4263s))
+    1. Although every test had passed, the demo app showed an error on the first completed lesson, because the new database table had not been created on that machine.
+    2. Teams that automate everything, from the idea to the final testing, end up with apps that lack taste or don't work as intended.
+12. **Build code from a few large parts that are simple to use from outside, because AI can then find its way and test them properly.** ([1:13:41](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4421s))
+    1. *Background: John Ousterhout's book A Philosophy of Software Design calls these deep modules: much functionality behind a small interface, the part other code uses. Shallow modules are many tiny files that depend on each other.*
+    2. With many tiny parts, AI must trace every link and tends to test each one alone, missing mistakes in how they work together.
+    3. Design the interfaces yourself and let AI write the insides; you keep a map of your code without reviewing every line.
+    4. A skill called "improve codebase architecture" finds parts worth joining; in the demo its top finding was quiz scoring, which had no tests.
+13. **Put finished plans away and don't polish new ones endlessly, because outdated documents mislead AI agents.** ([1:23:09](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=4989s))
+    1. A month later the names, files and even requirements may have changed, yet an agent that finds the old plan will trust it; Pocock calls this doc rot.
+    2. Pocock keeps plans as GitHub issues, online task records, and closes them when done, so an agent can still read them but sees they are finished.
+    3. Perfecting the requirements document brings little; the effort pays off in the opening interview and in testing the result.
+14. **Let the AI that writes code look up your coding rules when needed, but always give them to the AI that reviews it.** ([1:27:41](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5261s))
+    1. *Background: Pushing means the instruction is always sent to the agent, for example through the CLAUDE.md file. Pulling means the agent can open it when it wants, as with a skill.*
+    2. The reviewer needs both the new code and the rules in front of it, so it can compare the two.
+    3. Pocock's free tool Sandcastle runs this in parallel: a planner picks unblocked tickets, each gets its own isolated coder and reviewer, and a merger combines the results.
+    4. Pocock uses the cheaper model Sonnet to write code and the stronger Opus to review it, because reviewing needs more intelligence.
+15. **Treat the workflow as a cycle you adapt to yourself, and learn its principles from software books written before AI.** ([1:32:47](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=5567s))
+    1. Testing by hand creates new tickets, which can join the board even while agents are still working on earlier ones.
+    2. One or two developers can run this cycle and share the work for a full team review once they are happy with it.
+    3. Decades-old books already put good practice into plain English, so their ideas can go straight into instructions for AI.
