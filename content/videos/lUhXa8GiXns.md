@@ -9,6 +9,8 @@ publish: true
 
 Rob Shocks - Switch Dimension · 2026-09-08 · 12:57 · [Watch on YouTube](https://www.youtube.com/watch?v=lUhXa8GiXns)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/lUhXa8GiXns.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/lUhXa8GiXns.md)
+
 [![Pstack Is Agent Overkill. Use It Anyway!](https://i.ytimg.com/vi/lUhXa8GiXns/hqdefault.jpg)](https://www.youtube.com/watch?v=lUhXa8GiXns)
 
 ## Özet

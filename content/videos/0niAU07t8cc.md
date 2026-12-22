@@ -9,6 +9,8 @@ publish: true
 
 AI LABS · 2026-12-10 · 13:27 · [Watch on YouTube](https://www.youtube.com/watch?v=0niAU07t8cc)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/0niAU07t8cc.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/0niAU07t8cc.md)
+
 [![Anthropic Engineer Just Revealed How To 100x Claude Code](https://i.ytimg.com/vi/0niAU07t8cc/hqdefault.jpg)](https://www.youtube.com/watch?v=0niAU07t8cc)
 
 ## Özet

@@ -9,6 +9,8 @@ publish: true
 
 Jay E | RoboNuggets · 2026-11-23 · 16:34 · [Watch on YouTube](https://www.youtube.com/watch?v=IMSYKloMFrE)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/IMSYKloMFrE.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/IMSYKloMFrE.md)
+
 [![Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)](https://i.ytimg.com/vi/IMSYKloMFrE/hqdefault.jpg)](https://www.youtube.com/watch?v=IMSYKloMFrE)
 
 ## Özet

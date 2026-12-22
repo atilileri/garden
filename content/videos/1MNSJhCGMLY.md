@@ -9,6 +9,8 @@ publish: true
 
 Eric Tech · 2026-10-20 · 11:18 · [Watch on YouTube](https://www.youtube.com/watch?v=1MNSJhCGMLY)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/1MNSJhCGMLY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/1MNSJhCGMLY.md)
+
 [![Matt Pocock's 3 New Skills Close the AI Coding Loop](https://i.ytimg.com/vi/1MNSJhCGMLY/hqdefault.jpg)](https://www.youtube.com/watch?v=1MNSJhCGMLY)
 
 ## Özet

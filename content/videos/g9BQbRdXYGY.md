@@ -9,6 +9,8 @@ publish: true
 
 Lenny's Most Replayed Moments · 2026-07-30 · 14:57 · [Watch on YouTube](https://www.youtube.com/watch?v=g9BQbRdXYGY)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/g9BQbRdXYGY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/g9BQbRdXYGY.md)
+
 [![Why systems thinking is the most important skill in the AI era | Elizabeth Stone (CPTO, Netflix)](https://i.ytimg.com/vi/g9BQbRdXYGY/hqdefault.jpg)](https://www.youtube.com/watch?v=g9BQbRdXYGY)
 
 ## Özet

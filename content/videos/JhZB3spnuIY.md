@@ -9,6 +9,8 @@ publish: true
 
 AI LABS · 2026-11-17 · 13:47 · [Watch on YouTube](https://www.youtube.com/watch?v=JhZB3spnuIY)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/JhZB3spnuIY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/JhZB3spnuIY.md)
+
 [![Google's New Way Of Using Claude Code Is Insane](https://i.ytimg.com/vi/JhZB3spnuIY/hqdefault.jpg)](https://www.youtube.com/watch?v=JhZB3spnuIY)
 
 ## Özet

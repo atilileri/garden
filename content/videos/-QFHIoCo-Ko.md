@@ -9,6 +9,8 @@ publish: true
 
 AI Engineer · 2026-04-24 · 1:36:30 · [Watch on YouTube](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/-QFHIoCo-Ko.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/-QFHIoCo-Ko.md)
+
 [![Full Walkthrough: Workflow for AI Coding — Matt Pocock](https://i.ytimg.com/vi/-QFHIoCo-Ko/hqdefault.jpg)](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
 
 ## Özet

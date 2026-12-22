@@ -9,6 +9,8 @@ publish: true
 
 Matt D'Avella · 2026-11-30 · 15:59 · [Watch on YouTube](https://www.youtube.com/watch?v=B67GXKN-ivA)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/B67GXKN-ivA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/B67GXKN-ivA.md)
+
 [![Do the bare minimum](https://i.ytimg.com/vi/B67GXKN-ivA/hqdefault.jpg)](https://www.youtube.com/watch?v=B67GXKN-ivA)
 
 ## Özet

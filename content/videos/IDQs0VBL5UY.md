@@ -9,6 +9,8 @@ publish: true
 
 The Gray Cat · 2026-08-27 · 14:33 · [Watch on YouTube](https://www.youtube.com/watch?v=IDQs0VBL5UY)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/IDQs0VBL5UY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/IDQs0VBL5UY.md)
+
 [![Matt Pocock vs Addy Osmani: I Tested Both Skill Packs](https://i.ytimg.com/vi/IDQs0VBL5UY/hqdefault.jpg)](https://www.youtube.com/watch?v=IDQs0VBL5UY)
 
 ## Özet

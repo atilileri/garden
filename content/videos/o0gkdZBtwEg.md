@@ -9,6 +9,8 @@ publish: true
 
 IBM Technology · 2026-06-30 · 11:14 · [Watch on YouTube](https://www.youtube.com/watch?v=o0gkdZBtwEg)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/o0gkdZBtwEg.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/o0gkdZBtwEg.md)
+
 [![How KV Cache Speeds Up LLMs for Faster AI Models on GPUs](https://i.ytimg.com/vi/o0gkdZBtwEg/hqdefault.jpg)](https://www.youtube.com/watch?v=o0gkdZBtwEg)
 
 ## Özet

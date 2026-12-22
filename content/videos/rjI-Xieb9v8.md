@@ -9,6 +9,8 @@ publish: true
 
 Claude · 2026-12-15 · 5:58 · [Watch on YouTube](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/rjI-Xieb9v8.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/rjI-Xieb9v8.md)
+
 [![Hill climbing with Claude Code](https://i.ytimg.com/vi/rjI-Xieb9v8/hqdefault.jpg)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
 ## Özet

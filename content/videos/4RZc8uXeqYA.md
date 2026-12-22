@@ -9,6 +9,8 @@ publish: true
 
 Olaf Sulich · 2026-03-30 · 11:07 · [Watch on YouTube](https://www.youtube.com/watch?v=4RZc8uXeqYA)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/4RZc8uXeqYA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/4RZc8uXeqYA.md)
+
 [![Efektywne programowanie z AI: najważniejsze zasady](https://i.ytimg.com/vi/4RZc8uXeqYA/hqdefault.jpg)](https://www.youtube.com/watch?v=4RZc8uXeqYA)
 
 ## Özet

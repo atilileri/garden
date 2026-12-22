@@ -9,6 +9,8 @@ publish: true
 
 Hal Shin · 2026-12-06 · 13:30 · [Watch on YouTube](https://www.youtube.com/watch?v=jTc7a5_NPuw)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/jTc7a5_NPuw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/jTc7a5_NPuw.md)
+
 [![I Tested the First "Design Taste" Model (It Actually Gets UX)](https://i.ytimg.com/vi/jTc7a5_NPuw/hqdefault.jpg)](https://www.youtube.com/watch?v=jTc7a5_NPuw)
 
 ## Özet

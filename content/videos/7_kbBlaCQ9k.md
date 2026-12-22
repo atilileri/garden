@@ -9,6 +9,8 @@ publish: true
 
 Matt Palmer · 2026-12-11 · 1:32:41 · [Watch on YouTube](https://www.youtube.com/watch?v=7_kbBlaCQ9k)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/7_kbBlaCQ9k.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/7_kbBlaCQ9k.md)
+
 [![Software factories, the future of engineering, and mindset with Lauren Tan](https://i.ytimg.com/vi/7_kbBlaCQ9k/hqdefault.jpg)](https://www.youtube.com/watch?v=7_kbBlaCQ9k)
 
 ## Özet

@@ -9,6 +9,8 @@ publish: true
 
 Raner · 2026-09-22 · 38:02 · [Watch on YouTube](https://www.youtube.com/watch?v=NjoZoUm85x0)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/NjoZoUm85x0.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/NjoZoUm85x0.md)
+
 [![How I Shipped 2000 PRs Last Month — Trusting AI Agents｜Grok Bot｜Lauren Tan](https://i.ytimg.com/vi/NjoZoUm85x0/hqdefault.jpg)](https://www.youtube.com/watch?v=NjoZoUm85x0)
 
 ## Özet

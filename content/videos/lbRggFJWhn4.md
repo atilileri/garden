@@ -9,6 +9,8 @@ publish: true
 
 Hyperautomation Labs · 2026-04-27 · 6:46 · [Watch on YouTube](https://www.youtube.com/watch?v=lbRggFJWhn4)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/lbRggFJWhn4.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/lbRggFJWhn4.md)
+
 [![The AI Coding Workflow That Ships Features While You Sleep | Matt Pocock](https://i.ytimg.com/vi/lbRggFJWhn4/hqdefault.jpg)](https://www.youtube.com/watch?v=lbRggFJWhn4)
 
 ## Özet

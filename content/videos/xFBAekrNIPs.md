@@ -9,6 +9,8 @@ publish: true
 
 Owain Lewis - 100x  · 2026-12-15 · 23:01 · [Watch on YouTube](https://www.youtube.com/watch?v=xFBAekrNIPs)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/xFBAekrNIPs.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/xFBAekrNIPs.md)
+
 [![I Deleted ALL My Claude Code Skills](https://i.ytimg.com/vi/xFBAekrNIPs/hqdefault.jpg)](https://www.youtube.com/watch?v=xFBAekrNIPs)
 
 ## Özet

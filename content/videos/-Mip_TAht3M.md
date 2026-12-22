@@ -9,6 +9,8 @@ publish: true
 
 IBM Technology · 2026-12-14 · 9:08 · [Watch on YouTube](https://www.youtube.com/watch?v=-Mip_TAht3M)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/-Mip_TAht3M.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/-Mip_TAht3M.md)
+
 [![BMAD vs. GSD: Which Is Better for Agentic Coding?](https://i.ytimg.com/vi/-Mip_TAht3M/hqdefault.jpg)](https://www.youtube.com/watch?v=-Mip_TAht3M)
 
 ## Özet

@@ -9,6 +9,8 @@ publish: true
 
 Rob Shocks - Switch Dimension · 2026-05-18 · 15:32 · [Watch on YouTube](https://www.youtube.com/watch?v=VoxL_YmHR-I)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/VoxL_YmHR-I.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/VoxL_YmHR-I.md)
+
 [![I Tried Every Popular Claude Skills System, Here is the Best](https://i.ytimg.com/vi/VoxL_YmHR-I/hqdefault.jpg)](https://www.youtube.com/watch?v=VoxL_YmHR-I)
 
 ## Özet

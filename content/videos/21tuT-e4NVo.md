@@ -9,6 +9,8 @@ publish: true
 
 AI Engineer · 2026-11-08 · 20:28 · [Watch on YouTube](https://www.youtube.com/watch?v=21tuT-e4NVo)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/21tuT-e4NVo.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/21tuT-e4NVo.md)
+
 [![What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey](https://i.ytimg.com/vi/21tuT-e4NVo/hqdefault.jpg)](https://www.youtube.com/watch?v=21tuT-e4NVo)
 
 ## Özet

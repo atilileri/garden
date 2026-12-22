@@ -9,6 +9,8 @@ publish: true
 
 Beau Johnson · 2026-11-20 · 13:40 · [Watch on YouTube](https://www.youtube.com/watch?v=0E_b626WuwI)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/0E_b626WuwI.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/0E_b626WuwI.md)
+
 [![8,700 Stars in One Week: The GitHub Repos Blowing Up](https://i.ytimg.com/vi/0E_b626WuwI/hqdefault.jpg)](https://www.youtube.com/watch?v=0E_b626WuwI)
 
 ## Özet

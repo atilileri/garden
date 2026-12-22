@@ -9,6 +9,8 @@ publish: true
 
 Eric Tech · 2026-10-07 · 12:37 · [Watch on YouTube](https://www.youtube.com/watch?v=aggJvNZxfKA)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/aggJvNZxfKA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/aggJvNZxfKA.md)
+
 [![I Built a Self-Improving Software Factory](https://i.ytimg.com/vi/aggJvNZxfKA/hqdefault.jpg)](https://www.youtube.com/watch?v=aggJvNZxfKA)
 
 ## Özet

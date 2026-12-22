@@ -9,6 +9,8 @@ publish: true
 
 NextWork · 2026-11-30 · 16:51 · [Watch on YouTube](https://www.youtube.com/watch?v=wJ1ogS7bBLw)
 
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/wJ1ogS7bBLw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/wJ1ogS7bBLw.md)
+
 [![INSANE Websites People Are Building to get Hired](https://i.ytimg.com/vi/wJ1ogS7bBLw/hqdefault.jpg)](https://www.youtube.com/watch?v=wJ1ogS7bBLw)
 
 ## Özet
