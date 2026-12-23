@@ -9,7 +9,7 @@ publish: true
 
 Eric Tech · 2026-09-20 · 21:02 · [Watch on YouTube](https://www.youtube.com/watch?v=6CaQ9ZFuuKI)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/6CaQ9ZFuuKI.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/6CaQ9ZFuuKI.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/6CaQ9ZFuuKI.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/6CaQ9ZFuuKI.md)
 
 [![Claude Code: The Complete AI-Native SDLC Guide](https://i.ytimg.com/vi/6CaQ9ZFuuKI/hqdefault.jpg)](https://www.youtube.com/watch?v=6CaQ9ZFuuKI)
 

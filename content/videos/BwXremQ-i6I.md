@@ -9,7 +9,7 @@ publish: true
 
 IBM Technology · 2026-10-15 · 10:20 · [Watch on YouTube](https://www.youtube.com/watch?v=BwXremQ-i6I)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/BwXremQ-i6I.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/BwXremQ-i6I.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/BwXremQ-i6I.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/BwXremQ-i6I.md)
 
 [![Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://i.ytimg.com/vi/BwXremQ-i6I/hqdefault.jpg)](https://www.youtube.com/watch?v=BwXremQ-i6I)
 

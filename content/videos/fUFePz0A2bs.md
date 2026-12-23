@@ -9,7 +9,7 @@ publish: true
 
 Claude · 2026-12-09 · 57 · [Watch on YouTube](https://www.youtube.com/watch?v=fUFePz0A2bs)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/fUFePz0A2bs.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/fUFePz0A2bs.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/fUFePz0A2bs.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/fUFePz0A2bs.md)
 
 [![Introducing Explore](https://i.ytimg.com/vi/fUFePz0A2bs/hqdefault.jpg)](https://www.youtube.com/watch?v=fUFePz0A2bs)
 

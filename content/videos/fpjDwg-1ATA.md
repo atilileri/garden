@@ -9,7 +9,7 @@ publish: true
 
 Theo - t3․gg · 2026-12-09 · 13:30 · [Watch on YouTube](https://www.youtube.com/watch?v=fpjDwg-1ATA)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/fpjDwg-1ATA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/fpjDwg-1ATA.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/fpjDwg-1ATA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/fpjDwg-1ATA.md)
 
 [![I think I'm addicted to Neon](https://i.ytimg.com/vi/fpjDwg-1ATA/hqdefault.jpg)](https://www.youtube.com/watch?v=fpjDwg-1ATA)
 

@@ -9,7 +9,7 @@ publish: true
 
 AI LABS · 2026-10-25 · 15:54 · [Watch on YouTube](https://www.youtube.com/watch?v=xxf6D9jynFw)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/xxf6D9jynFw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/xxf6D9jynFw.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/xxf6D9jynFw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/xxf6D9jynFw.md)
 
 [![EGM: Google's New Way To Use Claude Code Is Insane](https://i.ytimg.com/vi/xxf6D9jynFw/hqdefault.jpg)](https://www.youtube.com/watch?v=xxf6D9jynFw)
 

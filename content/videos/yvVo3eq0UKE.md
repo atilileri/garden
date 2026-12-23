@@ -9,7 +9,7 @@ publish: true
 
 Theo - t3․gg · 2026-12-11 · 22:56 · [Watch on YouTube](https://www.youtube.com/watch?v=yvVo3eq0UKE)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/yvVo3eq0UKE.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/yvVo3eq0UKE.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/yvVo3eq0UKE.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/yvVo3eq0UKE.md)
 
 [![holy sh*t, they're back](https://i.ytimg.com/vi/yvVo3eq0UKE/hqdefault.jpg)](https://www.youtube.com/watch?v=yvVo3eq0UKE)
 

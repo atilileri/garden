@@ -9,7 +9,7 @@ publish: true
 
 AI Engineer · 2026-11-14 · 17:31 · [Watch on YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/O_zcc6Xl12g.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/O_zcc6Xl12g.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/O_zcc6Xl12g.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/O_zcc6Xl12g.md)
 
 [![All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](https://i.ytimg.com/vi/O_zcc6Xl12g/hqdefault.jpg)](https://www.youtube.com/watch?v=O_zcc6Xl12g)
 

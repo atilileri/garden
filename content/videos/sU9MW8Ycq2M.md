@@ -9,7 +9,7 @@ publish: true
 
 Rob Shocks - Switch Dimension · 2026-10-07 · 12:54 · [Watch on YouTube](https://www.youtube.com/watch?v=sU9MW8Ycq2M)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/sU9MW8Ycq2M.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/sU9MW8Ycq2M.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/sU9MW8Ycq2M.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/sU9MW8Ycq2M.md)
 
 [![Pocock vs Pstack vs Osmani: Which Skill Pack Wins?](https://i.ytimg.com/vi/sU9MW8Ycq2M/hqdefault.jpg)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)
 

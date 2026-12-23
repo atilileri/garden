@@ -9,7 +9,7 @@ publish: true
 
 Matt Pocock · 2026-11-18 · 1:09:30 · [Watch on YouTube](https://www.youtube.com/watch?v=jVBlkOF8sHk)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/jVBlkOF8sHk.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/jVBlkOF8sHk.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/jVBlkOF8sHk.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/jVBlkOF8sHk.md)
 
 [![Watch me ship a 21,000-line feature with mattpocock/skills](https://i.ytimg.com/vi/jVBlkOF8sHk/hqdefault.jpg)](https://www.youtube.com/watch?v=jVBlkOF8sHk)
 

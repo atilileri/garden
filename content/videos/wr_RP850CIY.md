@@ -9,7 +9,7 @@ publish: true
 
 Google for Developers · 2026-12-09 · 6:51 · [Watch on YouTube](https://www.youtube.com/watch?v=wr_RP850CIY)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/wr_RP850CIY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/wr_RP850CIY.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/wr_RP850CIY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/wr_RP850CIY.md)
 
 [![What Googlers built with Gemini 4 Neon](https://i.ytimg.com/vi/wr_RP850CIY/hqdefault.jpg)](https://www.youtube.com/watch?v=wr_RP850CIY)
 

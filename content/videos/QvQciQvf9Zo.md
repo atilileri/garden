@@ -9,7 +9,7 @@ publish: true
 
 Nate Herk | AI Automation · 2026-12-09 · 14:05 · [Watch on YouTube](https://www.youtube.com/watch?v=QvQciQvf9Zo)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/QvQciQvf9Zo.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/QvQciQvf9Zo.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/QvQciQvf9Zo.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/QvQciQvf9Zo.md)
 
 [![Claude Just Released the New Rules of How to Prompt it](https://i.ytimg.com/vi/QvQciQvf9Zo/hqdefault.jpg)](https://www.youtube.com/watch?v=QvQciQvf9Zo)
 

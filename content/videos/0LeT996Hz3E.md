@@ -9,7 +9,7 @@ publish: true
 
 AI Engineer · 2026-11-20 · 18:30 · [Watch on YouTube](https://www.youtube.com/watch?v=0LeT996Hz3E)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/0LeT996Hz3E.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/0LeT996Hz3E.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/0LeT996Hz3E.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/0LeT996Hz3E.md)
 
 [![Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp](https://i.ytimg.com/vi/0LeT996Hz3E/hqdefault.jpg)](https://www.youtube.com/watch?v=0LeT996Hz3E)
 

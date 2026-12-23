@@ -9,7 +9,7 @@ publish: true
 
 Matt Pocock · 2026-10-13 · 2:06 · [Watch on YouTube](https://www.youtube.com/watch?v=9uSygtI-6lw)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/9uSygtI-6lw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/9uSygtI-6lw.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/9uSygtI-6lw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/9uSygtI-6lw.md)
 
 [![Tell your agents to CARE about the codebase](https://i.ytimg.com/vi/9uSygtI-6lw/hqdefault.jpg)](https://www.youtube.com/watch?v=9uSygtI-6lw)
 

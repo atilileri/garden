@@ -9,7 +9,7 @@ publish: true
 
 Eric Tech · 2026-10-15 · 14:56 · [Watch on YouTube](https://www.youtube.com/watch?v=4wBVuj2an8E)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/4wBVuj2an8E.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/4wBVuj2an8E.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/4wBVuj2an8E.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/4wBVuj2an8E.md)
 
 [![Pstack: How a Cursor Engineer Ships Code With AI](https://i.ytimg.com/vi/4wBVuj2an8E/hqdefault.jpg)](https://www.youtube.com/watch?v=4wBVuj2an8E)
 

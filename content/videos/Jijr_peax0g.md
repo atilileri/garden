@@ -9,7 +9,7 @@ publish: true
 
 Tech Leadership by GitNation · 2026-11-13 · 20:36 · [Watch on YouTube](https://www.youtube.com/watch?v=Jijr_peax0g)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/Jijr_peax0g.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/Jijr_peax0g.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/Jijr_peax0g.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/Jijr_peax0g.md)
 
 [![Why Software Fundamentals Still Matter |  Matt Pocock | Total TypeScript & AI Hero Author](https://i.ytimg.com/vi/Jijr_peax0g/hqdefault.jpg)](https://www.youtube.com/watch?v=Jijr_peax0g)
 

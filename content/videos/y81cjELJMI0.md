@@ -9,7 +9,7 @@ publish: true
 
 Matt Pocock · 2026-10-13 · 1:34 · [Watch on YouTube](https://www.youtube.com/watch?v=y81cjELJMI0)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/y81cjELJMI0.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/y81cjELJMI0.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/y81cjELJMI0.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/y81cjELJMI0.md)
 
 [![Your skills are WAY TOO LONG](https://i.ytimg.com/vi/y81cjELJMI0/hqdefault.jpg)](https://www.youtube.com/watch?v=y81cjELJMI0)
 

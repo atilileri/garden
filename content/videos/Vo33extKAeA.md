@@ -9,7 +9,7 @@ publish: true
 
 Matt Pocock · 2026-10-16 · 1:25 · [Watch on YouTube](https://www.youtube.com/watch?v=Vo33extKAeA)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/sources/youtube/Vo33extKAeA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/Vo33extKAeA.md)
+My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/Vo33extKAeA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/Vo33extKAeA.md)
 
 [![Your agent is a tactical tornado](https://i.ytimg.com/vi/Vo33extKAeA/hqdefault.jpg)](https://www.youtube.com/watch?v=Vo33extKAeA)
 
