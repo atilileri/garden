@@ -57,6 +57,8 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. İnsan tek bir problemden bile öğreniyor; modelin ağırlıkları ise aynı anda çok sayıda problemle güncelleniyor ve kullanım sırasında değişmiyor.
    3. Uzun evrim sayesinde nesneleri kavramak bize kolay, matematik zor geliyor; yapay zekada tam tersi. Buna Moravec paradoksu deniyor.
    4. Einstein çevresinde gördüğü Newton dünyasının ötesine geçti; modeller çoğunlukla bilinen örneklerin arasını dolduruyor, iyi bir yeni soruyu puanlamak da zor.
+
+   ↩ [ai-flow: a personal AI coding workflow](https://github.com/atilileri/memex/blob/main/buckets/ai-flow.md#nugget-70b75d1032824662): Research out-of-domain generalization
 9. **Sıradaki sıçrama daha az veriden daha çok öğrenmeye bağlı; çünkü başta robotik olmak üzere birçok beceride örnek az, geri bildirim yavaş.** ([36:14](https://www.youtube.com/watch?v=EfajzpAoF0I&t=2174s)) <a id="ozet-9"></a>
    1. *Arka plan: Bugünkü dil modelleri aşama aşama eğitiliyor: önce devasa metinlerde sıradaki kelimeyi tahmin ediyor, sonra iyi örnek cevapları taklit ediyor, en son doğru ve yanlış denemelerine verilen ödüllerle öğreniyor.*
    2. Yapay zeka bilimci Yann LeCun'un yaklaşımı kelime yerine kavram tahmin ediyor; AlphaGo'nun baş araştırmacısı David Silver ise dil yerine sembolik ortamlarda, geniş hedeflerle öğrenen modeller istiyor.

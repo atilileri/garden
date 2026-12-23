@@ -27,6 +27,9 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. Sayfa kaydırıldıkça görüntü kafaya yakınlaşıyor, yanında ilgili iş, müşteriler ve yıllar beliriyor; böylece kariyer sırayla okunuyor.
    3. NextWork'ün, yapay zekâ destekli kodlama aracı Claude Code ile kendi sürümünü yapma rehberi ileri seviye ve 2,5 saatlik olarak gösteriliyor.
    4. Sunucu rehbere ücretsiz diyor, ancak rehberin sayfasında gereken araçların maliyeti 30-39 dolar olarak yazıyor.
+
+   ↩ [CV and portfolio sites](https://github.com/atilileri/memex/blob/main/buckets/portfolio-site.md#nugget-0eee55e03ffbd285): Find redesign ideas in the CV websites from a video
+
 3. **Etkileyici hareketin bir bedeli var: Ziyaretçi, yürüyen bir karakteri ya da takılan bir efekti beklemek zorunda kalınca sabrını yitiriyor.** ([2:01](https://www.youtube.com/watch?v=wJ1ogS7bBLw&t=121s)) <a id="ozet-3"></a>
    1. *Arka plan: Buradaki iki site de hazır şablonlar da sunan web sitesi yapma aracı Framer ile hazırlanmış.*
    2. Oyun sanatçısı Noor Ashby'nin portfolyosu 3D bir köy: Bir eve tıklıyorsunuz, küçük bir karakter oraya yürüyor ve proje sade, okunaklı bir sayfada açılıyor.
@@ -56,11 +59,17 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. De Marco'nun sayfası bir gözün içine yakınlaşıyor; ardından dev harfler, toplumsal konulu afişler, yaşam öyküsü ve font ile ödül sayılarını veren bir hedefler sayfası geliyor.
    3. Chen'in sayfası eski bir Nintendo'nun durduğu bir yatak odası: Her işveren için bir kartuş takıp konsolu açıyorsunuz, o işin videosu oynuyor.
    4. Sunucu oyun fikrini çok beğeniyor, ama kontrolleri çözmesi zaman almış; ayrıca sitenin biraz yavaş yüklendiğini söylüyor.
+
+   ↩ [CV and portfolio sites](https://github.com/atilileri/memex/blob/main/buckets/portfolio-site.md#nugget-0eee55e03ffbd285): Find redesign ideas in the CV websites from a video
+
 9. **Sayfanın geri kalanı sade olsa bile küçük, oyunbaz sürprizler bir portfolyoyu akılda kalıcı yapar.** ([14:01](https://www.youtube.com/watch?v=wJ1ogS7bBLw&t=841s)) <a id="ozet-9"></a>
    1. *Arka plan: Bao To, ürünleri hem tasarlayan hem kodlayan bir tasarım mühendisi. Urja Srivastava ise görsel iletişim tasarımcısı ve illüstratör; sunucunun listesinde bir numara.*
    2. NextWork, Bao To'nun sitesine işe alım yaparken rastlamış; göletteki ördekler tıklanınca komik şeyler söylüyor, altında ise sade, minimalist bir proje listesi var.
    3. Sayfanın en altında, bir koyuna yakınlaşıp küçük bir oyun oynayabildiğiniz minik bir çayır bulunuyor.
    4. Srivastava'nın projeleri rüzgârda kıpırdayan baskılar gibi asılı duruyor; iletişim sayfasında ise çizim bir bitkiyi sulayıp büyütüyorsunuz.
+
+   ↩ [CV and portfolio sites](https://github.com/atilileri/memex/blob/main/buckets/portfolio-site.md#nugget-0eee55e03ffbd285): Find redesign ideas in the CV websites from a video
+
 10. **Yapay zekâ yaygınlaştıkça gerçek işleri göstermek daha önemli hale geliyor, çünkü işverenler adayların gerçekte ne yaptığından daha çok şüphe ediyor.** ([16:02](https://www.youtube.com/watch?v=wJ1ogS7bBLw&t=962s)) <a id="ozet-10"></a>
     1. *Arka plan: Sunucu burada aynı zamanda NextWork'ün kendi portfolyo özelliğini tanıtıyor.*
     2. Sunucuya göre 190 ülkedeki kullanıcılardan hep aynı geri bildirim geliyor: İşverenler portfolyo görmek istiyor.

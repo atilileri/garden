@@ -27,6 +27,9 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. Yeni hesaplara 5 dolarlık ücretsiz bakiye veriliyor; bu, birkaç tasarım denemeye yetiyor.
    3. En kolay yol sitedeki sohbet kutusu: açılış sayfası, web uygulaması, mobil uygulama ya da slayt seçip isteğinizi yazıyorsunuz.
    4. API ayarlarını denemek için bir deneme alanı da var; belgelerde her kodlama ajanı için kurulum adımları yer alıyor.
+
+   ↩ [ai-flow: a personal AI coding workflow](https://github.com/atilileri/memex/blob/main/buckets/ai-flow.md#nugget-8b3a2ee8abebb7e8): Try UI/UX skills
+
 3. **Juice'a yalnızca web adresi verilince ürünü yanlış tahmin etti; sitenin gerçek içeriği verilince ise temiz, kullanılabilir bir sayfa çıkardı.** ([3:11](https://www.youtube.com/watch?v=jTc7a5_NPuw&t=191s)) <a id="ozet-3"></a>
    1. *Arka plan: Denemede kullanılan ürün, Hal'in sahada tek başına çalışanlar için yaptığı Safir uygulaması: Çalışan yola çıkmadan kayıt bırakıyor, ekip de kimin dönüşte geciktiğini görüyor.*
    2. Juice adresi açamadığı için isimden tahmin yürüttü ve uydurma bir siber güvenlik şirketine site tasarladı.
@@ -49,6 +52,8 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. Şık, siyah ilk sayfa hayal kırıklığı yarattı: Kartlar yazının üstüne biniyor, portre Hal'e benzemiyor, proje görselleri de uydurma.
    3. Hal, öne çıkarılmış bir proje ve oyununun gerçek ekran görüntüsünü içeren koyu gri ikinciyi beğendi; üçüncüsü fazla yeşildi, logosu da göze benziyordu.
    4. Hal, çok sayıda seçeneği yan yana görmek için sonsuz tuvalli bir yapay zekâ tasarım aracı olan ParaFrame'i de kullanıyor.
+
+   ↩ [ai-flow: a personal AI coding workflow](https://github.com/atilileri/memex/blob/main/buckets/ai-flow.md#nugget-8b3a2ee8abebb7e8): Try UI/UX skills
 8. **Bir tasarım yaklaşık 0,17 ile 2 dolar arasında tutuyor; bu, koca bir site için az, bu kadar küçük bir model için ise yüksek.** ([10:49](https://www.youtube.com/watch?v=jTc7a5_NPuw&t=649s)) <a id="ozet-8"></a>
    1. Dökümde e-posta 0,17, uygulama tasarımı 0,25, sunum 0,30, Overseed ana sayfalarının her biri ise 0,60 dolar civarında görünüyor.
    2. İki Safir sitesi 1,09 ve 1,59 dolara, tenis aksesuarları satan üç deneme mağazası ise 0,73 ila 2,03 dolara mal olmuş.

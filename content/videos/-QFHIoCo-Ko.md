@@ -22,6 +22,7 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. Pencere ne kadar büyük olursa olsun kalite 100.000 token civarında düşüyor; çünkü her yeni token diğerlerinin hepsiyle ilişkilendiriliyor ve yük karesel artıyor.
    3. Büyük bir iş aşamalara bölünebilir; her aşama aynı planla yeni bir konuşmada başlayınca hepsi smart zone içinde kalır.
    4. Bu aşamalar döngüye alınabilir; Ralph Wiggum denen yöntem yalnızca hedefi verip "küçük bir değişiklik yap" komutunu tekrarlar, ama Pocock daha fazla yapıyı tercih ediyor.
+
 2. **Yeni bir konuşma açmak, uzun bir konuşmayı araca özetletip sıkıştırmaktan daha iyi.** ([7:29](https://www.youtube.com/watch?v=-QFHIoCo-Ko&t=449s)) <a id="ozet-2"></a>
    1. *Arka plan: Model, konuşmalar arasında hiçbir şey hatırlamaz. Kodlama araçları yer açmak için iki yol sunar: clear, sabit başlangıç talimatları dışında her şeyi siler; compact ise konuşmanın yerine kısa bir yazılı geçmiş koyar.*
    2. Clear her seferinde aynı, bilinen duruma döndürür ve çalışma düzenini buna göre kurabilirsin; Pocock compact'i bu özelliği olmadığı için sevmiyor.
