@@ -4,12 +4,13 @@ description: "Jack Wotherspoon and Sam Sheffer of Google show seven projects tha
 date: "2026-12-09"
 tags: ["model-and-harness-choice", "gemini", "multi-agent", "mcp", "generative-art"]
 video_id: "wr_RP850CIY"
+aliases: ["videos/wr_RP850CIY"]
 publish: true
 ---
 
 Google for Developers · 2026-12-09 · 6:51 · [Watch on YouTube](https://www.youtube.com/watch?v=wr_RP850CIY)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/wr_RP850CIY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/wr_RP850CIY.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261210-video-what-googlers-built-with-gemini-4-neon.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261210-video-what-googlers-built-with-gemini-4-neon.md)
 
 [![What Googlers built with Gemini 4 Neon](https://i.ytimg.com/vi/wr_RP850CIY/hqdefault.jpg)](https://www.youtube.com/watch?v=wr_RP850CIY)
 
