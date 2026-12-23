@@ -45,7 +45,6 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. Oturumun sonunda skill'e dönüşeceğini baştan söyleyin ve Claude'u bir stajyer gibi düzeltin; örneğin "Hep en çok satan ürünle başla" deyin.
    3. Sonunda yaptıklarınızı skill'e çevirmesini isteyin; adımları ve düzeltmelerinizi doğrudan sohbetten alıyor.
    4. Her tekrar yeni durumlar ve geri bildirim ekliyor: Jay animasyon skill'ini böyle geliştiriyor, videolarının tarzı da tutarlı kalıyor.
-
 7. **Göstermesi anlatmasından kolay işlerde ekranınızı kaydedin; Claude kayda bakıp bir skill öneriyor.** ([9:10](https://www.youtube.com/watch?v=IMSYKloMFrE&t=550s)) <a id="ozet-7"></a>
    1. *Arka plan: Bu, seviye 3 ve Claude masaüstü uygulamasındaki "Record a skill" seçeneğiyle yapılıyor. Ekrandaki nota göre yalnızca Mac'te, Pro, Max, Ultra ve Team planlarında var.*
    2. Yeni bir çalışanı eğitir gibi neye neden tıkladığınızı anlatın; Claude tıklamalar ve yazdıklarınız kadar sesinizden de öğreniyor.
@@ -61,7 +60,6 @@ My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/yo
    2. Kendiniz gezinmek yerine dizini Claude'a verip size hangilerinin uyduğunu sorun; Codex veya Cursor için yapılanlar da genellikle çalışıyor.
    3. Yalnızca güvendiğiniz kaynakları kullanın; yüklemeden önce Claude her dosyayı okuyup sade dille açıklasın, verilerinizi dışarı gönderen bir şey varsa belirtsin.
    4. Ardından skill'i kendi araçlarınıza, dosyalarınıza ve çalışma biçiminize uyarlatın; bu genellikle olduğu gibi kullanmaktan iyi sonuç veriyor.
-
 10. **Bazen bir işi hiç skill kullanmadan yaptırın; çünkü eski modeller için yazılmış ayrıntılı talimatlar yenilerini kısıtlayabiliyor.** ([13:34](https://www.youtube.com/watch?v=IMSYKloMFrE&t=814s)) <a id="ozet-10"></a>
     1. *Arka plan: Bu, seviye 6. Fikir, Claude Code'un yaratıcısı Boris Cherny'den geliyor: Altı ayda bir talimat dosyalarınızı, skill'lerinizi ve hook'larınızı (otomatik çalışan betikler) silip modelin tek başına ne yaptığına bakmayı öneriyor.*
     2. Jay silmeyi önermiyor: Claude'a aynı işi bir kez skill'le, bir kez skill'siz yaptırıp iki sonucu karşılaştırın.
