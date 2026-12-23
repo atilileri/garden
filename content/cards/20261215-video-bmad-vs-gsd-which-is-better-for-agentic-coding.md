@@ -4,12 +4,13 @@ description: "Sam Anthony, a data scientist at IBM, compares BMAD and GSD, two w
 date: "2026-12-14"
 tags: ["context-engineering", "ai-coding-workflow", "agent-skills", "spec-driven-development", "subagents", "multi-agent", "skill-packs", "agent-delegation"]
 video_id: "-Mip_TAht3M"
+aliases: ["videos/-Mip_TAht3M"]
 publish: true
 ---
 
 IBM Technology · 2026-12-14 · 9:08 · [Watch on YouTube](https://www.youtube.com/watch?v=-Mip_TAht3M)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/-Mip_TAht3M.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/-Mip_TAht3M.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261215-video-bmad-vs-gsd-which-is-better-for-agentic-coding.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261215-video-bmad-vs-gsd-which-is-better-for-agentic-coding.md)
 
 [![BMAD vs. GSD: Which Is Better for Agentic Coding?](https://i.ytimg.com/vi/-Mip_TAht3M/hqdefault.jpg)](https://www.youtube.com/watch?v=-Mip_TAht3M)
 

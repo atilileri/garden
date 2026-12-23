@@ -4,12 +4,13 @@ description: "Rob Shocks, who teaches building software with AI, compares the po
 date: "2026-05-18"
 tags: ["agent-skills"]
 video_id: "VoxL_YmHR-I"
+aliases: ["videos/VoxL_YmHR-I"]
 publish: true
 ---
 
 Rob Shocks - Switch Dimension · 2026-05-18 · 15:32 · [Watch on YouTube](https://www.youtube.com/watch?v=VoxL_YmHR-I)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/VoxL_YmHR-I.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/VoxL_YmHR-I.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-i-tried-every-popular-claude-skills-system-here-is.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-i-tried-every-popular-claude-skills-system-here-is.md)
 
 [![I Tried Every Popular Claude Skills System, Here is the Best](https://i.ytimg.com/vi/VoxL_YmHR-I/hqdefault.jpg)](https://www.youtube.com/watch?v=VoxL_YmHR-I)
 

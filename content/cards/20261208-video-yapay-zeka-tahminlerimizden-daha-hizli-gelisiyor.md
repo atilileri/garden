@@ -4,12 +4,13 @@ description: "Yusuf Efe, who researches AI reasoning at Google DeepMind (Google'
 date: "2026-11-22"
 tags: ["context-engineering", "agent-trust-and-verification", "generalization", "reward-hacking", "ai-for-science", "multi-agent"]
 video_id: "EfajzpAoF0I"
+aliases: ["videos/EfajzpAoF0I"]
 publish: true
 ---
 
 49W · 2026-11-22 · 1:22:40 · [Watch on YouTube](https://www.youtube.com/watch?v=EfajzpAoF0I)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/EfajzpAoF0I.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/EfajzpAoF0I.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-yapay-zeka-tahminlerimizden-daha-hizli-gelisiyor.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-yapay-zeka-tahminlerimizden-daha-hizli-gelisiyor.md)
 
 [![“Yapay Zeka, tahminlerimizden daha hızlı gelişiyor” DeepMind Araştırmacısı Yusuf Efe | Yuvarlak Masa](https://i.ytimg.com/vi/EfajzpAoF0I/hqdefault.jpg)](https://www.youtube.com/watch?v=EfajzpAoF0I)
 

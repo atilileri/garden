@@ -4,12 +4,13 @@ description: "Lauren Tan (known as poteto) works on Grok Bot, SpaceXSI's desktop
 date: "2026-11-14"
 tags: ["agent-trust-and-verification"]
 video_id: "O_zcc6Xl12g"
+aliases: ["videos/O_zcc6Xl12g"]
 publish: true
 ---
 
 AI Engineer · 2026-11-14 · 17:31 · [Watch on YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/O_zcc6Xl12g.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/O_zcc6Xl12g.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-all-code-is-slop-except-mine-lauren-tan-spacexsi.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-all-code-is-slop-except-mine-lauren-tan-spacexsi.md)
 
 [![All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI](https://i.ytimg.com/vi/O_zcc6Xl12g/hqdefault.jpg)](https://www.youtube.com/watch?v=O_zcc6Xl12g)
 

@@ -4,12 +4,13 @@ description: "Matt Pocock, a TypeScript teacher with a popular library of agent 
 date: "2026-10-03"
 tags: ["agent-trust-and-verification"]
 video_id: "MN9dGgmLyso"
+aliases: ["videos/MN9dGgmLyso"]
 publish: true
 ---
 
 Matt Pocock · 2026-10-03 · 1:05:36 · [Watch on YouTube](https://www.youtube.com/watch?v=MN9dGgmLyso)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/MN9dGgmLyso.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/MN9dGgmLyso.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-live-poteto-creator-of-pstack-on-shipping-1-000s.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-live-poteto-creator-of-pstack-on-shipping-1-000s.md)
 
 [![LIVE: Poteto (creator of pstack) on shipping 1,000's of PR's a month at SpaceX](https://i.ytimg.com/vi/MN9dGgmLyso/hqdefault.jpg)](https://www.youtube.com/watch?v=MN9dGgmLyso)
 

@@ -4,12 +4,13 @@ description: "YouTuber Beau Johnson tried five open-source tools for coding agen
 date: "2026-11-20"
 tags: ["agent-skills", "agent-trust-and-verification", "github-trending", "code-review", "plan-mode", "frontend"]
 video_id: "0E_b626WuwI"
+aliases: ["videos/0E_b626WuwI"]
 publish: true
 ---
 
 Beau Johnson · 2026-11-20 · 13:40 · [Watch on YouTube](https://www.youtube.com/watch?v=0E_b626WuwI)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/0E_b626WuwI.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/0E_b626WuwI.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-8-700-stars-in-one-week-the-github-repos-blowing.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-8-700-stars-in-one-week-the-github-repos-blowing.md)
 
 [![8,700 Stars in One Week: The GitHub Repos Blowing Up](https://i.ytimg.com/vi/0E_b626WuwI/hqdefault.jpg)](https://www.youtube.com/watch?v=0E_b626WuwI)
 

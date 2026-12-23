@@ -4,12 +4,13 @@ description: "A presenter from AI LABS, a software company's channel, tests the 
 date: "2026-10-25"
 tags: ["ai-coding-workflow", "agent-trust-and-verification", "context-engineering", "agent-skills", "spec-driven-development", "subagents", "claude-code", "drift-detection"]
 video_id: "xxf6D9jynFw"
+aliases: ["videos/xxf6D9jynFw"]
 publish: true
 ---
 
 AI LABS · 2026-10-25 · 15:54 · [Watch on YouTube](https://www.youtube.com/watch?v=xxf6D9jynFw)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/xxf6D9jynFw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/xxf6D9jynFw.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-egm-googles-new-way-to-use-claude-code-is-insane.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-egm-googles-new-way-to-use-claude-code-is-insane.md)
 
 [![EGM: Google's New Way To Use Claude Code Is Insane](https://i.ytimg.com/vi/xxf6D9jynFw/hqdefault.jpg)](https://www.youtube.com/watch?v=xxf6D9jynFw)
 

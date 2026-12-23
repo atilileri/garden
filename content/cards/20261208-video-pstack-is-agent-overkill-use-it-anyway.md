@@ -4,12 +4,13 @@ description: "Rob Shocks, who makes videos about building software with AI, revi
 date: "2026-09-08"
 tags: ["agent-skills"]
 video_id: "lUhXa8GiXns"
+aliases: ["videos/lUhXa8GiXns"]
 publish: true
 ---
 
 Rob Shocks - Switch Dimension · 2026-09-08 · 12:57 · [Watch on YouTube](https://www.youtube.com/watch?v=lUhXa8GiXns)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/lUhXa8GiXns.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/lUhXa8GiXns.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-pstack-is-agent-overkill-use-it-anyway.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-pstack-is-agent-overkill-use-it-anyway.md)
 
 [![Pstack Is Agent Overkill. Use It Anyway!](https://i.ytimg.com/vi/lUhXa8GiXns/hqdefault.jpg)](https://www.youtube.com/watch?v=lUhXa8GiXns)
 

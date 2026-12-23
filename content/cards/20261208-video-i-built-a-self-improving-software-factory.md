@@ -4,12 +4,13 @@ description: "Eric Tech, a former senior engineer at Amazon and Microsoft, shows
 date: "2026-10-07"
 tags: ["ai-coding-workflow"]
 video_id: "aggJvNZxfKA"
+aliases: ["videos/aggJvNZxfKA"]
 publish: true
 ---
 
 Eric Tech · 2026-10-07 · 12:37 · [Watch on YouTube](https://www.youtube.com/watch?v=aggJvNZxfKA)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/aggJvNZxfKA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/aggJvNZxfKA.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-i-built-a-self-improving-software-factory.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-i-built-a-self-improving-software-factory.md)
 
 [![I Built a Self-Improving Software Factory](https://i.ytimg.com/vi/aggJvNZxfKA/hqdefault.jpg)](https://www.youtube.com/watch?v=aggJvNZxfKA)
 

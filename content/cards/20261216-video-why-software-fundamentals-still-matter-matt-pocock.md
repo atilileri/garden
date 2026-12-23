@@ -4,12 +4,13 @@ description: "Matt Pocock, a TypeScript teacher who now trains developers to wor
 date: "2026-11-13"
 tags: ["agent-trust-and-verification", "ai-coding-workflow", "domain-language", "agent-skills", "code-review", "software-factory", "verification", "subagents", "frontend", "testing"]
 video_id: "Jijr_peax0g"
+aliases: ["videos/Jijr_peax0g"]
 publish: true
 ---
 
 Tech Leadership by GitNation · 2026-11-13 · 20:36 · [Watch on YouTube](https://www.youtube.com/watch?v=Jijr_peax0g)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/Jijr_peax0g.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/Jijr_peax0g.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261216-video-why-software-fundamentals-still-matter-matt-pocock.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261216-video-why-software-fundamentals-still-matter-matt-pocock.md)
 
 [![Why Software Fundamentals Still Matter |  Matt Pocock | Total TypeScript & AI Hero Author](https://i.ytimg.com/vi/Jijr_peax0g/hqdefault.jpg)](https://www.youtube.com/watch?v=Jijr_peax0g)
 

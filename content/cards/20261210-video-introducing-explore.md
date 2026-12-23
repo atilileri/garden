@@ -4,12 +4,13 @@ description: "This is a wordless product clip from Anthropic, the company behind
 date: "2026-12-09"
 tags: ["claude", "artifacts", "product-launch"]
 video_id: "fUFePz0A2bs"
+aliases: ["videos/fUFePz0A2bs"]
 publish: true
 ---
 
 Claude · 2026-12-09 · 57 · [Watch on YouTube](https://www.youtube.com/watch?v=fUFePz0A2bs)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/fUFePz0A2bs.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/fUFePz0A2bs.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261210-video-introducing-explore.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261210-video-introducing-explore.md)
 
 [![Introducing Explore](https://i.ytimg.com/vi/fUFePz0A2bs/hqdefault.jpg)](https://www.youtube.com/watch?v=fUFePz0A2bs)
 

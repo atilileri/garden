@@ -4,12 +4,13 @@ description: "Theo, a developer and YouTuber who builds tools for AI coding, rev
 date: "2026-12-11"
 tags: ["model-and-harness-choice", "agent-trust-and-verification", "benchmarks", "token-cost", "code-review", "ui-generation", "game-development", "openai"]
 video_id: "yvVo3eq0UKE"
+aliases: ["videos/yvVo3eq0UKE"]
 publish: true
 ---
 
 Theo - t3․gg · 2026-12-11 · 22:56 · [Watch on YouTube](https://www.youtube.com/watch?v=yvVo3eq0UKE)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/yvVo3eq0UKE.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/yvVo3eq0UKE.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261211-video-holy-sh-t-theyre-back.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261211-video-holy-sh-t-theyre-back.md)
 
 [![holy sh*t, they're back](https://i.ytimg.com/vi/yvVo3eq0UKE/hqdefault.jpg)](https://www.youtube.com/watch?v=yvVo3eq0UKE)
 

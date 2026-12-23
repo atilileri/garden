@@ -4,12 +4,13 @@ description: "Eric, a former Amazon and Microsoft engineer who runs the Eric Tec
 date: "2026-10-20"
 tags: ["ai-coding-workflow", "agent-skills"]
 video_id: "1MNSJhCGMLY"
+aliases: ["videos/1MNSJhCGMLY"]
 publish: true
 ---
 
 Eric Tech · 2026-10-20 · 11:18 · [Watch on YouTube](https://www.youtube.com/watch?v=1MNSJhCGMLY)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/1MNSJhCGMLY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/1MNSJhCGMLY.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-matt-pococks-3-new-skills-close-the-ai-coding-loop.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-matt-pococks-3-new-skills-close-the-ai-coding-loop.md)
 
 [![Matt Pocock's 3 New Skills Close the AI Coding Loop](https://i.ytimg.com/vi/1MNSJhCGMLY/hqdefault.jpg)](https://www.youtube.com/watch?v=1MNSJhCGMLY)
 

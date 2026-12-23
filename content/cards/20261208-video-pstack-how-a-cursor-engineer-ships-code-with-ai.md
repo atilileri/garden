@@ -4,12 +4,13 @@ description: "Eric, a former Amazon and Microsoft engineer who makes videos on A
 date: "2026-10-15"
 tags: ["agent-skills", "ai-coding-workflow"]
 video_id: "4wBVuj2an8E"
+aliases: ["videos/4wBVuj2an8E"]
 publish: true
 ---
 
 Eric Tech · 2026-10-15 · 14:56 · [Watch on YouTube](https://www.youtube.com/watch?v=4wBVuj2an8E)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/4wBVuj2an8E.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/4wBVuj2an8E.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-pstack-how-a-cursor-engineer-ships-code-with-ai.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-pstack-how-a-cursor-engineer-ships-code-with-ai.md)
 
 [![Pstack: How a Cursor Engineer Ships Code With AI](https://i.ytimg.com/vi/4wBVuj2an8E/hqdefault.jpg)](https://www.youtube.com/watch?v=4wBVuj2an8E)
 

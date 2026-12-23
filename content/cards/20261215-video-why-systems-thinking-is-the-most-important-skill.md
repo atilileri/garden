@@ -4,12 +4,13 @@ description: "Elizabeth Stone, who leads product and technology at Netflix, tell
 date: "2026-07-30"
 tags: ["agent-trust-and-verification", "context-engineering", "systems-thinking", "platform-engineering", "design-systems", "ai-careers"]
 video_id: "g9BQbRdXYGY"
+aliases: ["videos/g9BQbRdXYGY"]
 publish: true
 ---
 
 Lenny's Most Replayed Moments · 2026-07-30 · 14:57 · [Watch on YouTube](https://www.youtube.com/watch?v=g9BQbRdXYGY)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/g9BQbRdXYGY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/g9BQbRdXYGY.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261215-video-why-systems-thinking-is-the-most-important-skill.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261215-video-why-systems-thinking-is-the-most-important-skill.md)
 
 [![Why systems thinking is the most important skill in the AI era | Elizabeth Stone (CPTO, Netflix)](https://i.ytimg.com/vi/g9BQbRdXYGY/hqdefault.jpg)](https://www.youtube.com/watch?v=g9BQbRdXYGY)
 

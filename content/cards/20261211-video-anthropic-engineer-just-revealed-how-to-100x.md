@@ -4,12 +4,13 @@ description: "The AI LABS channel walks through an article by Addy Osmani, an en
 date: "2026-12-10"
 tags: ["ai-coding-workflow", "agent-trust-and-verification", "claude-code", "prompting", "agent-delegation", "verification"]
 video_id: "0niAU07t8cc"
+aliases: ["videos/0niAU07t8cc"]
 publish: true
 ---
 
 AI LABS · 2026-12-10 · 13:27 · [Watch on YouTube](https://www.youtube.com/watch?v=0niAU07t8cc)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/0niAU07t8cc.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/0niAU07t8cc.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261211-video-anthropic-engineer-just-revealed-how-to-100x.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261211-video-anthropic-engineer-just-revealed-how-to-100x.md)
 
 [![Anthropic Engineer Just Revealed How To 100x Claude Code](https://i.ytimg.com/vi/0niAU07t8cc/hqdefault.jpg)](https://www.youtube.com/watch?v=0niAU07t8cc)
 

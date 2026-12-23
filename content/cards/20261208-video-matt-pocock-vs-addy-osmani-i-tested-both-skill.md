@@ -4,12 +4,13 @@ description: "The Gray Cat, a YouTube channel about AI coding, built the same ap
 date: "2026-08-27"
 tags: ["agent-skills", "ai-coding-workflow", "agent-trust-and-verification", "skill-packs", "spec-driven-development", "token-cost", "code-review"]
 video_id: "IDQs0VBL5UY"
+aliases: ["videos/IDQs0VBL5UY"]
 publish: true
 ---
 
 The Gray Cat · 2026-08-27 · 14:33 · [Watch on YouTube](https://www.youtube.com/watch?v=IDQs0VBL5UY)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/IDQs0VBL5UY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/IDQs0VBL5UY.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-matt-pocock-vs-addy-osmani-i-tested-both-skill.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-matt-pocock-vs-addy-osmani-i-tested-both-skill.md)
 
 [![Matt Pocock vs Addy Osmani: I Tested Both Skill Packs](https://i.ytimg.com/vi/IDQs0VBL5UY/hqdefault.jpg)](https://www.youtube.com/watch?v=IDQs0VBL5UY)
 

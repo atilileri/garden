@@ -4,12 +4,13 @@ description: "Theo, a developer and YouTuber who builds T3 Code (an app for work
 date: "2026-12-09"
 tags: ["model-and-harness-choice", "agent-trust-and-verification", "context-engineering", "gemini", "performance-optimization", "long-running-agents", "t3-code"]
 video_id: "fpjDwg-1ATA"
+aliases: ["videos/fpjDwg-1ATA"]
 publish: true
 ---
 
 Theo - t3․gg · 2026-12-09 · 13:30 · [Watch on YouTube](https://www.youtube.com/watch?v=fpjDwg-1ATA)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/fpjDwg-1ATA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/fpjDwg-1ATA.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261211-video-i-think-im-addicted-to-neon.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261211-video-i-think-im-addicted-to-neon.md)
 
 [![I think I'm addicted to Neon](https://i.ytimg.com/vi/fpjDwg-1ATA/hqdefault.jpg)](https://www.youtube.com/watch?v=fpjDwg-1ATA)
 

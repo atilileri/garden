@@ -4,12 +4,13 @@ description: "Jay E, who runs the AI business community RoboNuggets, explains wh
 date: "2026-11-23"
 tags: ["agent-skills", "model-and-harness-choice", "claude-code", "hobbling", "skill-creator"]
 video_id: "IMSYKloMFrE"
+aliases: ["videos/IMSYKloMFrE"]
 publish: true
 ---
 
 Jay E | RoboNuggets · 2026-11-23 · 16:34 · [Watch on YouTube](https://www.youtube.com/watch?v=IMSYKloMFrE)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/IMSYKloMFrE.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/IMSYKloMFrE.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-anthropics-engineers-stopped-building-ai-agents.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-anthropics-engineers-stopped-building-ai-agents.md)
 
 [![Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead)](https://i.ytimg.com/vi/IMSYKloMFrE/hqdefault.jpg)](https://www.youtube.com/watch?v=IMSYKloMFrE)
 

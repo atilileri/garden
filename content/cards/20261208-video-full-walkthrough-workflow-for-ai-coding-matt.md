@@ -4,12 +4,13 @@ description: "Matt Pocock, a teacher of AI coding, builds one feature live to sh
 date: "2026-04-24"
 tags: ["ai-coding-workflow", "context-engineering"]
 video_id: "-QFHIoCo-Ko"
+aliases: ["videos/-QFHIoCo-Ko"]
 publish: true
 ---
 
 AI Engineer · 2026-04-24 · 1:36:30 · [Watch on YouTube](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/-QFHIoCo-Ko.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/-QFHIoCo-Ko.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-full-walkthrough-workflow-for-ai-coding-matt.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-full-walkthrough-workflow-for-ai-coding-matt.md)
 
 [![Full Walkthrough: Workflow for AI Coding — Matt Pocock](https://i.ytimg.com/vi/-QFHIoCo-Ko/hqdefault.jpg)](https://www.youtube.com/watch?v=-QFHIoCo-Ko)
 

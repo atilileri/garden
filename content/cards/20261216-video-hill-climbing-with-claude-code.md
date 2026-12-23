@@ -4,12 +4,13 @@ description: "Delba de Oliveira from the Claude Code team explains evals (automa
 date: "2026-12-15"
 tags: ["agent-trust-and-verification", "agent-skills", "evals", "claude-code", "reward-hacking", "benchmarks", "prompting", "verification"]
 video_id: "rjI-Xieb9v8"
+aliases: ["videos/rjI-Xieb9v8"]
 publish: true
 ---
 
 Claude · 2026-12-15 · 5:58 · [Watch on YouTube](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/rjI-Xieb9v8.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/rjI-Xieb9v8.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261216-video-hill-climbing-with-claude-code.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261216-video-hill-climbing-with-claude-code.md)
 
 [![Hill climbing with Claude Code](https://i.ytimg.com/vi/rjI-Xieb9v8/hqdefault.jpg)](https://www.youtube.com/watch?v=rjI-Xieb9v8)
 

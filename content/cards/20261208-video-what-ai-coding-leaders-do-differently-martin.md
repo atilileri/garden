@@ -4,12 +4,13 @@ description: "Martin Harrysson, Prakhar Dixit and Shilpa Khatana of the consulti
 date: "2026-11-08"
 tags: ["ai-coding-workflow", "ai-side-effects"]
 video_id: "21tuT-e4NVo"
+aliases: ["videos/21tuT-e4NVo"]
 publish: true
 ---
 
 AI Engineer · 2026-11-08 · 20:28 · [Watch on YouTube](https://www.youtube.com/watch?v=21tuT-e4NVo)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/21tuT-e4NVo.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/21tuT-e4NVo.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-what-ai-coding-leaders-do-differently-martin.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-what-ai-coding-leaders-do-differently-martin.md)
 
 [![What AI Coding Leaders Do Differently - Martin Harrysson, Shilpa Khatana & Prakhar Dixit, McKinsey](https://i.ytimg.com/vi/21tuT-e4NVo/hqdefault.jpg)](https://www.youtube.com/watch?v=21tuT-e4NVo)
 

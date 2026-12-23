@@ -4,12 +4,13 @@ description: "Eric, a former Amazon and Microsoft engineer, walks through Anthro
 date: "2026-09-20"
 tags: ["ai-coding-workflow"]
 video_id: "6CaQ9ZFuuKI"
+aliases: ["videos/6CaQ9ZFuuKI"]
 publish: true
 ---
 
 Eric Tech · 2026-09-20 · 21:02 · [Watch on YouTube](https://www.youtube.com/watch?v=6CaQ9ZFuuKI)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/6CaQ9ZFuuKI.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/6CaQ9ZFuuKI.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-claude-code-the-complete-ai-native-sdlc-guide.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-claude-code-the-complete-ai-native-sdlc-guide.md)
 
 [![Claude Code: The Complete AI-Native SDLC Guide](https://i.ytimg.com/vi/6CaQ9ZFuuKI/hqdefault.jpg)](https://www.youtube.com/watch?v=6CaQ9ZFuuKI)
 

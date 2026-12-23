@@ -4,12 +4,13 @@ description: "Matt Pocock, a TypeScript teacher who publishes reusable instructi
 date: "2026-11-18"
 tags: ["ai-coding-workflow", "domain-language"]
 video_id: "jVBlkOF8sHk"
+aliases: ["videos/jVBlkOF8sHk"]
 publish: true
 ---
 
 Matt Pocock · 2026-11-18 · 1:09:30 · [Watch on YouTube](https://www.youtube.com/watch?v=jVBlkOF8sHk)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/jVBlkOF8sHk.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/jVBlkOF8sHk.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-watch-me-ship-a-21-000-line-feature-with.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-watch-me-ship-a-21-000-line-feature-with.md)
 
 [![Watch me ship a 21,000-line feature with mattpocock/skills](https://i.ytimg.com/vi/jVBlkOF8sHk/hqdefault.jpg)](https://www.youtube.com/watch?v=jVBlkOF8sHk)
 

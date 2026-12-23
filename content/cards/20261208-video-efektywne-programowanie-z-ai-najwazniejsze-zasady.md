@@ -4,12 +4,13 @@ description: "Olaf Sulich, a Polish developer who no longer writes code by hand,
 date: "2026-03-30"
 tags: ["context-engineering"]
 video_id: "4RZc8uXeqYA"
+aliases: ["videos/4RZc8uXeqYA"]
 publish: true
 ---
 
 Olaf Sulich · 2026-03-30 · 11:07 · [Watch on YouTube](https://www.youtube.com/watch?v=4RZc8uXeqYA)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/4RZc8uXeqYA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/4RZc8uXeqYA.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-efektywne-programowanie-z-ai-najwazniejsze-zasady.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-efektywne-programowanie-z-ai-najwazniejsze-zasady.md)
 
 [![Efektywne programowanie z AI: najważniejsze zasady](https://i.ytimg.com/vi/4RZc8uXeqYA/hqdefault.jpg)](https://www.youtube.com/watch?v=4RZc8uXeqYA)
 

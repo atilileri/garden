@@ -4,12 +4,13 @@ description: "Matt Palmer and Lauren Tan, who build the AI agent products Grok B
 date: "2026-12-11"
 tags: ["agent-trust-and-verification", "ai-coding-workflow", "agent-skills", "software-factory", "verification", "token-cost", "cloud-agents", "harness-engineering", "developer-experience"]
 video_id: "7_kbBlaCQ9k"
+aliases: ["videos/7_kbBlaCQ9k"]
 publish: true
 ---
 
 Matt Palmer · 2026-12-11 · 1:32:41 · [Watch on YouTube](https://www.youtube.com/watch?v=7_kbBlaCQ9k)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/7_kbBlaCQ9k.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/7_kbBlaCQ9k.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261212-video-software-factories-the-future-of-engineering-and.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261212-video-software-factories-the-future-of-engineering-and.md)
 
 [![Software factories, the future of engineering, and mindset with Lauren Tan](https://i.ytimg.com/vi/7_kbBlaCQ9k/hqdefault.jpg)](https://www.youtube.com/watch?v=7_kbBlaCQ9k)
 

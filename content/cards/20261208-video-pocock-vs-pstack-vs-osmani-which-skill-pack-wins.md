@@ -4,12 +4,13 @@ description: "Rob Shocks, who makes videos about AI coding, compares three popul
 date: "2026-10-07"
 tags: ["agent-skills", "ai-coding-workflow"]
 video_id: "sU9MW8Ycq2M"
+aliases: ["videos/sU9MW8Ycq2M"]
 publish: true
 ---
 
 Rob Shocks - Switch Dimension · 2026-10-07 · 12:54 · [Watch on YouTube](https://www.youtube.com/watch?v=sU9MW8Ycq2M)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/sU9MW8Ycq2M.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/sU9MW8Ycq2M.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-pocock-vs-pstack-vs-osmani-which-skill-pack-wins.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-pocock-vs-pstack-vs-osmani-which-skill-pack-wins.md)
 
 [![Pocock vs Pstack vs Osmani: Which Skill Pack Wins?](https://i.ytimg.com/vi/sU9MW8Ycq2M/hqdefault.jpg)](https://www.youtube.com/watch?v=sU9MW8Ycq2M)
 

@@ -4,12 +4,13 @@ description: "Matt D'Avella, a YouTuber and father of two, spent about eight mon
 date: "2026-11-30"
 tags: ["habits", "strength-training", "minimum-effective-dose", "behavior-design"]
 video_id: "B67GXKN-ivA"
+aliases: ["videos/B67GXKN-ivA"]
 publish: true
 ---
 
 Matt D'Avella · 2026-11-30 · 15:59 · [Watch on YouTube](https://www.youtube.com/watch?v=B67GXKN-ivA)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/B67GXKN-ivA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/B67GXKN-ivA.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261210-video-do-the-bare-minimum.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261210-video-do-the-bare-minimum.md)
 
 [![Do the bare minimum](https://i.ytimg.com/vi/B67GXKN-ivA/hqdefault.jpg)](https://www.youtube.com/watch?v=B67GXKN-ivA)
 

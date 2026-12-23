@@ -4,12 +4,13 @@ description: "Owain Lewis, an AI engineer who runs a consultancy, argues that de
 date: "2026-12-15"
 tags: ["agent-skills", "context-engineering", "ai-coding-workflow", "agent-trust-and-verification", "claude-code", "evals", "prompting", "software-factory", "minimum-effective-dose", "benchmarks"]
 video_id: "xFBAekrNIPs"
+aliases: ["videos/xFBAekrNIPs"]
 publish: true
 ---
 
 Owain Lewis - 100x  · 2026-12-15 · 23:01 · [Watch on YouTube](https://www.youtube.com/watch?v=xFBAekrNIPs)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/xFBAekrNIPs.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/xFBAekrNIPs.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261216-video-i-deleted-all-my-claude-code-skills.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261216-video-i-deleted-all-my-claude-code-skills.md)
 
 [![I Deleted ALL My Claude Code Skills](https://i.ytimg.com/vi/xFBAekrNIPs/hqdefault.jpg)](https://www.youtube.com/watch?v=xFBAekrNIPs)
 

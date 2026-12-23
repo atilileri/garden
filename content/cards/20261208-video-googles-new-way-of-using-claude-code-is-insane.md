@@ -4,12 +4,13 @@ description: "The software company behind the AI LABS channel explains a Google 
 date: "2026-11-17"
 tags: ["context-engineering"]
 video_id: "JhZB3spnuIY"
+aliases: ["videos/JhZB3spnuIY"]
 publish: true
 ---
 
 AI LABS · 2026-11-17 · 13:47 · [Watch on YouTube](https://www.youtube.com/watch?v=JhZB3spnuIY)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/JhZB3spnuIY.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/JhZB3spnuIY.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-googles-new-way-of-using-claude-code-is-insane.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-googles-new-way-of-using-claude-code-is-insane.md)
 
 [![Google's New Way Of Using Claude Code Is Insane](https://i.ytimg.com/vi/JhZB3spnuIY/hqdefault.jpg)](https://www.youtube.com/watch?v=JhZB3spnuIY)
 

@@ -4,12 +4,13 @@ description: "Matt Pocock, who makes videos about coding with AI, argues that AI
 date: "2026-10-16"
 tags: ["agent-trust-and-verification"]
 video_id: "Vo33extKAeA"
+aliases: ["videos/Vo33extKAeA"]
 publish: true
 ---
 
 Matt Pocock · 2026-10-16 · 1:25 · [Watch on YouTube](https://www.youtube.com/watch?v=Vo33extKAeA)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/Vo33extKAeA.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/Vo33extKAeA.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-your-agent-is-a-tactical-tornado.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-your-agent-is-a-tactical-tornado.md)
 
 [![Your agent is a tactical tornado](https://i.ytimg.com/vi/Vo33extKAeA/hqdefault.jpg)](https://www.youtube.com/watch?v=Vo33extKAeA)
 

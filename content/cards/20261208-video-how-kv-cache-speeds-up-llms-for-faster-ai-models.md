@@ -4,12 +4,13 @@ description: "Legare Kerrison, a developer advocate at Red Hat, explains why a l
 date: "2026-06-30"
 tags: ["llm-inference-and-tokens"]
 video_id: "o0gkdZBtwEg"
+aliases: ["videos/o0gkdZBtwEg"]
 publish: true
 ---
 
 IBM Technology · 2026-06-30 · 11:14 · [Watch on YouTube](https://www.youtube.com/watch?v=o0gkdZBtwEg)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/o0gkdZBtwEg.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/o0gkdZBtwEg.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-how-kv-cache-speeds-up-llms-for-faster-ai-models.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-how-kv-cache-speeds-up-llms-for-faster-ai-models.md)
 
 [![How KV Cache Speeds Up LLMs for Faster AI Models on GPUs](https://i.ytimg.com/vi/o0gkdZBtwEg/hqdefault.jpg)](https://www.youtube.com/watch?v=o0gkdZBtwEg)
 

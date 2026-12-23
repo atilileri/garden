@@ -4,12 +4,13 @@ description: "A narrator from the channel Hyperautomation Labs sums up a 90-minu
 date: "2026-04-27"
 tags: ["ai-coding-workflow", "context-engineering"]
 video_id: "lbRggFJWhn4"
+aliases: ["videos/lbRggFJWhn4"]
 publish: true
 ---
 
 Hyperautomation Labs · 2026-04-27 · 6:46 · [Watch on YouTube](https://www.youtube.com/watch?v=lbRggFJWhn4)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/lbRggFJWhn4.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/lbRggFJWhn4.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-the-ai-coding-workflow-that-ships-features-while.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-the-ai-coding-workflow-that-ships-features-while.md)
 
 [![The AI Coding Workflow That Ships Features While You Sleep | Matt Pocock](https://i.ytimg.com/vi/lbRggFJWhn4/hqdefault.jpg)](https://www.youtube.com/watch?v=lbRggFJWhn4)
 

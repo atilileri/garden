@@ -4,12 +4,13 @@ description: "Hal Shin, a developer who builds small software tools and makes vi
 date: "2026-12-06"
 tags: ["ai-design", "ui-generation", "claude-code-plugins", "web-design"]
 video_id: "jTc7a5_NPuw"
+aliases: ["videos/jTc7a5_NPuw"]
 publish: true
 ---
 
 Hal Shin · 2026-12-06 · 13:30 · [Watch on YouTube](https://www.youtube.com/watch?v=jTc7a5_NPuw)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/jTc7a5_NPuw.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/jTc7a5_NPuw.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-i-tested-the-first-design-taste-model-it-actually.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-i-tested-the-first-design-taste-model-it-actually.md)
 
 [![I Tested the First "Design Taste" Model (It Actually Gets UX)](https://i.ytimg.com/vi/jTc7a5_NPuw/hqdefault.jpg)](https://www.youtube.com/watch?v=jTc7a5_NPuw)
 

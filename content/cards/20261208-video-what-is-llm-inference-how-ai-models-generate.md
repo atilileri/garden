@@ -4,12 +4,13 @@ description: "Grace Ableidinger, a developer advocate at Red Hat, follows one me
 date: "2026-10-22"
 tags: ["llm-inference-and-tokens"]
 video_id: "615-yWyS1n0"
+aliases: ["videos/615-yWyS1n0"]
 publish: true
 ---
 
 IBM Technology · 2026-10-22 · 7:45 · [Watch on YouTube](https://www.youtube.com/watch?v=615-yWyS1n0)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/615-yWyS1n0.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/615-yWyS1n0.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-what-is-llm-inference-how-ai-models-generate.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-what-is-llm-inference-how-ai-models-generate.md)
 
 [![What Is LLM Inference? How AI Models Generate Responses](https://i.ytimg.com/vi/615-yWyS1n0/hqdefault.jpg)](https://www.youtube.com/watch?v=615-yWyS1n0)
 

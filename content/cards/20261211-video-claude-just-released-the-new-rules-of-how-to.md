@@ -4,12 +4,13 @@ description: "Nate Herk, who makes videos about AI automation, walks through an 
 date: "2026-12-09"
 tags: ["agent-skills", "agent-trust-and-verification", "model-and-harness-choice", "context-engineering", "harness-engineering", "prompting", "claude-code", "token-cost"]
 video_id: "QvQciQvf9Zo"
+aliases: ["videos/QvQciQvf9Zo"]
 publish: true
 ---
 
 Nate Herk | AI Automation · 2026-12-09 · 14:05 · [Watch on YouTube](https://www.youtube.com/watch?v=QvQciQvf9Zo)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/QvQciQvf9Zo.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/QvQciQvf9Zo.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261211-video-claude-just-released-the-new-rules-of-how-to.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261211-video-claude-just-released-the-new-rules-of-how-to.md)
 
 [![Claude Just Released the New Rules of How to Prompt it](https://i.ytimg.com/vi/QvQciQvf9Zo/hqdefault.jpg)](https://www.youtube.com/watch?v=QvQciQvf9Zo)
 

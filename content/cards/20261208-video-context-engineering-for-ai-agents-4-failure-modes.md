@@ -4,12 +4,13 @@ description: "Martin Keen of IBM explains why AI agents (AI programs that work t
 date: "2026-10-15"
 tags: ["context-engineering"]
 video_id: "BwXremQ-i6I"
+aliases: ["videos/BwXremQ-i6I"]
 publish: true
 ---
 
 IBM Technology · 2026-10-15 · 10:20 · [Watch on YouTube](https://www.youtube.com/watch?v=BwXremQ-i6I)
 
-My notes (private): [card](https://github.com/atilileri/memex/blob/main/cards/youtube/BwXremQ-i6I.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/youtube/BwXremQ-i6I.md)
+My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/20261208-video-context-engineering-for-ai-agents-4-failure-modes.md) · [raw](https://github.com/atilileri/memex/blob/main/raw/20261208-video-context-engineering-for-ai-agents-4-failure-modes.md)
 
 [![Context Engineering for AI Agents: 4 Failure Modes to Avoid](https://i.ytimg.com/vi/BwXremQ-i6I/hqdefault.jpg)](https://www.youtube.com/watch?v=BwXremQ-i6I)
 
