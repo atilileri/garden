@@ -28,6 +28,8 @@ My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/202
    2. Tüm ilerleme panoda tutuluyor; istediğiniz an durdurabiliyorsunuz, sonraki çalıştırma her kartın bulunduğu sütundan devam ediyor.
    3. İnsan onayı gereken ticket Blocked'a geçiyor; ekranda görünen kendi uygulamasının panosunda 137 ticket birleştirilmiş, bekleyen yok.
    4. Önce ucuz bir model ticket'ı kolay, orta veya zor diye sınıflıyor, sonra uygun model işi yapıyor: varsayılan olarak kolaya Sonnet 5.5, ortaya Opus 5.5.
+
+   ↩ [ai-flow: a personal AI coding workflow](https://github.com/atilileri/memex/blob/main/buckets/ai-flow.md#nugget-33c43ca13ac4433b): Automate the software factory on GitHub Projects: a timer runs the Claude CLI and picks up issues
 3. **Geliştirici agent kod yazmadan önce o koda gerçekten ihtiyaç olup olmadığına bakıyor ve kullanacağı araçların gerçek dokümantasyonunu okuyor.** ([3:42](https://www.youtube.com/watch?v=aggJvNZxfKA&t=222s)) <a id="ozet-3"></a>
    1. *Arka plan: Ponytail, agent'ı olabildiğince az kod yazan "tembel bir kıdemli geliştirici" gibi davrandıran popüler bir skill. Context7 ise kod kütüphanelerinin güncel dokümantasyonunu getiren bir skill.*
    2. Agent'lar aynı kodu tekrar tekrar yazmaya yatkın; bu hem dosyaları şişiriyor hem de her fazla satır daha çok token (AI modellerinin ücretlendirdiği metin birimi) harcıyor.
@@ -48,6 +50,8 @@ My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/202
    2. Sentry'yi, PostHog'u, GitHub issue'larını, birleştirilmiş pull request'leri ve kodun mimarisini tarıyor; varsayılan olarak son 14 güne bakıyor.
    3. Her bulgu önce doğrulanıyor, sonra sizin onayınızdan geçiyor, ancak ondan sonra Backlog'a ekleniyor; toplayıcı hiçbir kartı kendisi Ready'ye taşımıyor.
    4. Yeni özellik fikirleri de bir beyin fırtınası skill'iyle GitHub issue'suna çevrildikten sonra aynı yoldan girebiliyor.
+
+   ↩ [ai-flow: a personal AI coding workflow](https://github.com/atilileri/memex/blob/main/buckets/ai-flow.md#nugget-33c43ca13ac4433b): Automate the software factory on GitHub Projects: a timer runs the Claude CLI and picks up issues
 7. **Sıradan görünen bir sayfa, tasarım yönünde anlaştıktan sonra bir agent'ın onu birkaç tur boyunca eleştirip düzeltmesiyle iyileştirilebilir.** ([9:22](https://www.youtube.com/watch?v=aggJvNZxfKA&t=562s)) <a id="ozet-7"></a>
    1. *Arka plan: Bu ayrı skill'in adı ui-refine-loop. AI ile yapılan sayfaların yavan ve birbirine benzeyen görünümünü önlemek için hazırlanmış impeccable adlı tasarım skill'ine dayanıyor.*
    2. Sayfayı ve düşük kontrast ya da sıkışık boşluklar gibi gördüğünüz sorunları söylüyorsunuz; o da minimal mi, cesur mu, nasıl bir yön istediğinizi soruyor.
