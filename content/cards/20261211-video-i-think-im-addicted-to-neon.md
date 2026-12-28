@@ -32,6 +32,9 @@ My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/202
    2. Azalma, sıkıştırılmış uzak oturumlarda %69,1 (352,5 KB'den 109,1 KB'ye), sıkıştırılmamış masaüstü oturumlarında %76,9 oldu.
    3. Gerekirse hepsini kolayca reddedebilsin diye ortak etiketli 16 pull request açtı; Theo biraz düzeltmeden sonra işi birleştirdi ve uygulama artık daha hızlı hissettiriyor.
    4. Üstelik Neon yavaş yanıt veriyor ve cache'i (önceden işlenmiş metnin yeniden kullanılması) OpenAI ve Anthropic modellerine göre 100 kata kadar daha sık ıskalıyor.
+
+   ↩ [ai-flow: a personal AI coding workflow](https://github.com/atilileri/memex/blob/main/buckets/ai-flow.md#nugget-youtube-WAgDpy3XecM-7): While planning, ai-flow finds a goal it can measure and sets a target that sounds impossible
+
 4. **Kazanç, koda dokunmadan önce verinin gerçekte nereye gittiğini ölçmekten geldi.** ([5:14](https://www.youtube.com/watch?v=fpjDwg-1ATA&t=314s)) <a id="ozet-4"></a>
    1. Agent'lar önce bütün ağ yollarını çıkarıp bir skor tablosu kurdu; sıkıştırılmış uzak trafiğin %73,6'sının konuşmaları açmaktan ve sayfalar arasında gezinmekten geldiği görüldü.
    2. Asıl kazanç israfı kesmekten geldi: Uygulama, ekranda zaten gizlenen içeriği gönderiyor, akan yanıtın her yeni parçasında da bütün metni baştan yolluyordu.
@@ -53,6 +56,8 @@ My card (private): [card](https://github.com/atilileri/memex/blob/main/cards/202
    1. Kod kalitesi Anthropic'in gerisinde, ama çalışan bir sürüm kanıttır: "Mümkün değil" diyen modele bunu gösterip daha temiz ve güvenilir halini isteyebilirsiniz.
    2. Önerisi, önem verdiğiniz bir kod tabanını açıp Neon'a %50 ya da 20 kat hızlanma gibi keyfi bir hedefe ulaşana kadar durmamasını söylemek.
    3. Kullanıcıları hızı az da olsa önemseyen herkesin Gemini aboneliği alması ya da token'a para vermesi gerektiğini düşünüyor; gerçek kodda böyle kazançları başka hiçbir modelde görmemiş.
+
+   ↩ [ai-flow: a personal AI coding workflow](https://github.com/atilileri/memex/blob/main/buckets/ai-flow.md#nugget-youtube-WAgDpy3XecM-7): While planning, ai-flow finds a goal it can measure and sets a target that sounds impossible
 
 ## Summary
 
